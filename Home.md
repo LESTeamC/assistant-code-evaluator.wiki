@@ -2,4 +2,4 @@
 
 The following table demonstrates our product vision for assistant code:
 
-![ProductVisionBoard]()
+![ProductVisionBoard](https://github.com/LESTeamC/assistant-code-evaluator/ProductVisionBoard.jpg)
