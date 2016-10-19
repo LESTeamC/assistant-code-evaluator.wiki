@@ -2,6 +2,7 @@
 
 The following table demonstrates our product vision for assistant code:
 
-![ProductVisionBoard](https://github.com/LESTeamC/repository/assistant-code-evaluator/ProductVisionBoard.jpg)
+[ProductVisionBoard]
+[[https://github.com/LESTeamC/assistant-code-evaluator/ProductVisionBoard.png|alt=Product Vision]]
 
-Also available in .pdf format at:[ProductVision](https://github.com/LESTeamC/assistant-code-evaluator/TheProductVisionBoard_TeamC.pdf)
+Also available in .pdf format at : [TheProductVisionBoard_TeamC](https://github.com/LESTeamC/assistant-code-evaluator)
