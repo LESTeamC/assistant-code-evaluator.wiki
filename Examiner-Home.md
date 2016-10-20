@@ -11,8 +11,7 @@ So that I have the information about what exercises I will be grading
 
 Input | Expected Result
 --- | --- |
-On the left side of the screen, there is a window with the student's submitted code| The examiner work screen is presented
- | Verification done successfuly.
+On the left side of the screen, there is a window with the student's submitted code| Verification done successfuly.
 
 As an examiner
 I want to see which exercises are already graded
