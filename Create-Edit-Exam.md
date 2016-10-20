@@ -27,8 +27,8 @@ Nr | User Story Flow
 
 Nr | Alternative Flow
 --- | --- |
-2 | If the choosen code language isnt recognized by the program a warning/attention icon must appear.
-5,6 | If the given import isnt valid, a pop-up warning must be show.
+2 | If the choosen code language isnt recognized by the program a warning/attention icon must be shown.
+5,6 | If the given import isnt valid, a pop-up warning must be shown.
 7 | If any exam characteristic isnt valid, the systems returns to the exam page and a warning pop-up must be shown.
  
 
@@ -45,9 +45,12 @@ Nr | User Story Flow
 
 Nr | Alternative Flow
 --- | --- |
-2 | If the choosen code language isnt recognized by the program a warning/attention icon must appear.
-5,6 | If the given import isnt valid, a pop-up warning must be show.
+2 | If the choosen code language isnt recognized by the program a warning/attention icon must be shown.
+5,6 | If the given import isnt valid, a pop-up warning must be shown.
 7 | If any exam characteristic isnt valid, the systems returns to the exam page and a warning pop-up must be shown.
+
+
+# Observations/Constraints
 
 
 
