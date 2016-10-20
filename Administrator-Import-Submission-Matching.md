@@ -24,9 +24,7 @@ On the matching screen, verify the following criteria: Lines without a student n
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Click on the Insert Comment button| A popup is presented with a text area
-Insert a brief comment and click Cancel| The popup disappears.
-Click on the Insert Comment button| A popup is presented without any text.
+Click on the cancel button| The home screen is presented
 
 **As an administrator**<br>
 **I want to** upload a .zip file with .c files on the platform<br>
@@ -35,8 +33,4 @@ Click on the Insert Comment button| A popup is presented without any text.
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Click on the Insert Comment button| A popup is presented with a text area
-Insert a brief comment and click Cancel| The popup disappears.
-Click on the Insert Comment button| A popup is presented without any text.
-Fill the text area with a brief comment and click "Submit"| The popup disappears.
-Click on the Insert Comment button| A popup is presented with the previously inserted text.
+Click on the confirmation button| The home screen is presented. The file was successfully uploaded
