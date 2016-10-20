@@ -28,7 +28,7 @@ Click on the cancel button| The home screen is presented
 
 **As an administrator**<br>
 **I want to** upload a .zip file with .c files on the platform<br>
-**So that ** I have all exams within the file available on the platform.<br>
+**So that** I have all exams within the file available on the platform.<br>
 
 #### _Acceptance test_
 Input | Expected Result
