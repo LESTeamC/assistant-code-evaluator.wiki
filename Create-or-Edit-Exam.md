@@ -8,9 +8,11 @@
 
 ## User Story 1
 
-![https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Create%20Exam.png](Create Exam)
+https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Create%20Exam.png
 
 ## User Story 2
+
+https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Edit%20Exam.png
 
 # Acceptence Test
 
