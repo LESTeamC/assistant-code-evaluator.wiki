@@ -27,7 +27,7 @@ Input | Expected Result
 Verify that the question of the exercise is displayed on the top right side of the screen| Verification successfully.
 
 **As an examiner**<br>
-**I want to** Be able to fill the grading criteria of the selected exercise<br>
+**I want to** be able to fill the grading criteria of the selected exercise<br>
 **So that** I can me able to grade the submission<br>
 
 #### _Acceptance test_
@@ -37,7 +37,7 @@ Verify that the different criteria belong to the exercise| Verification done suc
 Change the grade of each criteria| The total grade of the submission changes accordingly.
 
 **As an examiner**<br>
-**I want to** See all the information about the submission, like the student and exam information<br>
+**I want to** see all the information about the submission, like the student and exam information<br>
 **So that** I can have context about the submission<br>
 
 #### _Acceptance test_
@@ -46,7 +46,7 @@ Input | Expected Result
 Verify that all the relevant exercise information is hown on the bottom of the screen| Verification done successfully.
 
 **As an examiner**<br>
-**I want to **Be able to save my progress<br>
+**I want to** be able to save my progress<br>
 **So that** I avoid the risk of losing my work, as well as continue grading another time<br>
 
 #### _Acceptance test_
@@ -58,7 +58,7 @@ Return to the Dashboard screen| The information displayed on the exercise and su
 Return to the Workstation by selecting the same submission| The grade did not change to it's original state.
 
 **As an examiner**<br>
-**I want to** Be able to navigate to my home dashboard<br>
+**I want to** be able to navigate to my home dashboard<br>
 **So that** I can select another submission from the list.<br>
 
 #### _Acceptance test_
@@ -68,7 +68,7 @@ Click on the Home icon| The Dashboard screen is presented.
 
 **As an examiner**<br>
 **I want to** be able to navigate to the previous and next exercise from the list<br>
-**So that **I have a continuous workflow, while examining<br>
+**So that** I have a continuous workflow, while examining<br>
 
 #### _Acceptance test_
 Input | Expected Result
@@ -89,9 +89,9 @@ Click on the "Right" arrow button| The criteria and final score were saved.
 Click on the "Left" arrow button| The criteria and final score were saved.
 Click on the home button| The criteria and final score were saved.
 
-As an examiner<br>
-I want to Be able to insert a plain text commentary to each submission<br>
-So that I can have context when consulting the submission later.<br>
+**As an examiner**<br>
+**I want to** be able to insert a plain text commentary to each submission<br>
+**So that** I can have context when consulting the submission later.<br>
 
 #### _Acceptance test_
 Input | Expected Result
