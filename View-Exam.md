@@ -35,3 +35,13 @@ Enter in the platform and is presented a list of exams with the info about them.
 Input | Expected Result
 --- | --- |
 Enter in the platform and select “EDIT EXAM” on the left bottom side of the screen.| By clicking the button I want to be redirect to the Edit Exam page.
+
+
+**As an administrator**<br>
+**I want to** import submissions<br>
+**So that** I can have a list of examiners<br>
+
+#### _Acceptance test_
+Input | Expected Result
+--- | --- |
+Enter in the platform and select “Import Submissions” on the right bottom side of the screen.| By clicking the button I want to be redirect to the Import Submissions page.
