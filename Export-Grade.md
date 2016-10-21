@@ -13,4 +13,4 @@
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Enter in the platform and select “EXPORT GRADE” on the right bottom side of the screen.| A new Pop-up is available to select the path for document save.
+Enter in the platform and select “EXPORT GRADE” on the right bottom side of the screen.| A new Pop-up is available to select the path for document save and the confirmation that the documents finished downloading.
