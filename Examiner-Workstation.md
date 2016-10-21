@@ -5,11 +5,11 @@
 ![examiner_work](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Examiner_Work.png?raw=true)
 
 ## User Stories and Acceptance Tests:
-**Assumptions:** The examiner is already loged in!
+**Assumptions:** The examiner is already logged in!
 
 **As an examiner**<br>
 **I want to** be able to see the submission’s code on an appropriate window<br>
-**So that **I can be able to fill the criteria accordingly<br>
+**So that** I can be able to fill the criteria accordingly<br>
 
 #### _Acceptance test_
 Input | Expected Result
@@ -28,7 +28,7 @@ Verify that the question of the exercise is displayed on the top right side of t
 
 **As an examiner**<br>
 **I want to** Be able to fill the grading criteria of the selected exercise<br>
-**So that** i can me able to grade the submission<br>
+**So that** I can me able to grade the submission<br>
 
 #### _Acceptance test_
 Input | Expected Result
@@ -38,7 +38,7 @@ Change the grade of each criteria| The total grade of the submission changes acc
 
 **As an examiner**<br>
 **I want to** See all the information about the submission, like the student and exam information<br>
-**So that** i can have context about the submission<br>
+**So that** I can have context about the submission<br>
 
 #### _Acceptance test_
 Input | Expected Result
@@ -47,7 +47,7 @@ Verify that all the relevant exercise information is hown on the bottom of the s
 
 **As an examiner**<br>
 **I want to **Be able to save my progress<br>
-**So that** i avoid the risk of losing my work, as well as continue grading another time<br>
+**So that** I avoid the risk of losing my work, as well as continue grading another time<br>
 
 #### _Acceptance test_
 Input | Expected Result
@@ -59,7 +59,7 @@ Return to the Workstation by selecting the same submission| The grade did not ch
 
 **As an examiner**<br>
 **I want to** Be able to navigate to my home dashboard<br>
-**So that** i can select another submission from the list.<br>
+**So that** I can select another submission from the list.<br>
 
 #### _Acceptance test_
 Input | Expected Result
