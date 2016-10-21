@@ -2,7 +2,7 @@
 
 ## Mockup
 
-![view_examiner](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/VIEW_EXAMINER.pdf)
+![view_examiner](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/VIEW_EXAMINER.png?raw=true)
 
 ## User Stories and Acceptance Tests :
 **Assumptions:** The administrator is already logged in.
