@@ -8,6 +8,15 @@
 **Assumptions:** The administrator is already logged in and has some examiners available.
 
 **As an administrator**<br>
+**I want to** view a table with my exams and respective created questions<br>
+**So that** I can delegate examinaters to questions from an exam<br>
+
+#### _Acceptance test_
+Input | Expected Result
+--- | --- |
+Select "Delegate" from sidebar on the left side of the screen.| A table with my exams and created questions appears.
+
+**As an administrator**<br>
 **I want to** select the examiners available to evaluate from a list<br>
 **So that** I can delegate an examiner per exam question<br>
 
@@ -15,6 +24,7 @@
 Input | Expected Result
 --- | --- |
 Select a row in the table with an exam and respective question number.| Delegate option in bottom button becomes available to assign a examiner.
+
 
 
 ## Mockup "DELEGATE POPUP SCREEN"
