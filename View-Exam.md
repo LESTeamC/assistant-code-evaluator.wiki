@@ -1,0 +1,26 @@
+# View Exam
+
+## Mockup
+
+![Login_ADMIN](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/View-Exams.png?raw=true)
+
+## User Stories and Acceptance Tests :
+
+**As an administrator**<br>
+**I want to** e able to view all exams<br>
+**So that** I can preview the finished ones and the ones to be finished<br>
+
+#### _Acceptance test_
+Input | Expected Result
+--- | --- |
+Enter in the platform and is presented a list of exams with the info about them.| Several options are available for exam treatment.
+
+
+**As an administrator**<br>
+**I want to** order the exams by name, date or status<br>
+**So that** I can preview the finished ones and the ones to be finished, the most recents or search for especific ones<br>
+
+#### _Acceptance test_
+Input | Expected Result
+--- | --- |
+Enter in the platform and is presented a list of exams with the info about them.| By clicking the title on the list I want the exams to be present in the order that it is selected.
