@@ -19,11 +19,11 @@ Input | Expected Result
 click on the Create button | warning sign indicating that a new examiner entry has been created.
 
 **As an administrator**<br>
-**I want to** be alerted if I am trying to create an examiner’s info without name and/or username and/or password    <br>
+**I want to** be alerted if the password and confirm password fields do not match<br>
 **So that** I can prevent this action. <br>
 
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-click on the Create button | warning sign mentioning the field(s) with no information.
+click on the Create button with different inputs on the password and confirm password fields | warning sign mentioning the field do not match.
 
