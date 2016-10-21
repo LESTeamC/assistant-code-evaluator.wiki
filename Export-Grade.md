@@ -10,9 +10,14 @@
 **I want to** Export grades<br>
 **So that** I can save the grades and evaluate the students for the semester<br>
 
+**As an administrator**<br>
+**I want to** be warned when the exporting is finished<br>
+**So that** I can complete my tasks<br>
+
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
 Enter in the platform and select “EXPORT GRADE” on the right bottom side of the screen.| A new Pop-up is available to select the path for document save and the confirmation that the documents finished downloading.
+
 
 
