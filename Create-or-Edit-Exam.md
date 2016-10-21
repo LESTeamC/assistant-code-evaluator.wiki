@@ -1,59 +1,52 @@
 # User Stories
 
-(1) As an Administrator I want to create an exam. So that i can have an automatic evaluation.
+## Mockup
 
-(2) As an Administrator I want to edit an exam. So that I can correct mistakes.
+![Create Exam](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Create%20Exam.png?raw=true)
 
-# Mockups
+![Edit Exam](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Edit%20Exam.png?raw=true)
 
-## User Story 1
+# User Stories and Acceptence Tests:
 
-https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Create%20Exam.png
+**Assumptions:**  The administrator is already logged in!
 
-## User Story 2
+**As an administrator**<br>
+**I want to** to create an exam. 
+**So that** I can have an automatic evaluation.
 
-https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Edit%20Exam.png
-
-# Acceptence Test
-
-## User Story 1
-
-Nr | User Story Flow 
+#### _Acceptance test_
+Input | Expected Result
 --- | --- |
-1 | Admin writes exam title, degree, class, date.
-2 | Chooses the code language.
-3 | Chooses Examiners
-4 | Adds exercises
-5 | Imports students
-6 | Imports library.
-7 | Finally saves the exam. 
+Create Exam| The Exam is saved and ready to be edited/updated.
 
-Nr | Alternative Flow
+**Assumptions:**  <br>The administrator is already logged in! <br>There must be an existing exam!
+
+
+**As an administrator**<br>
+**I want to** to edit an exam. 
+**So that** I can have an automatic evaluation.
+
+#### _Acceptance test_
+Input | Expected Result
 --- | --- |
-2 | If the choosen code language isnt recognized by the program a warning/attention icon must be shown.
-5,6 | If the given import isnt valid, a pop-up warning must be shown.
-7 | If any exam characteristic isnt valid, the systems returns to the exam page and a warning pop-up must be shown.
- 
+EditExam| The Exam is updated.
 
-##  User Story 2 (same as user story 1)
-Nr | User Story Flow 
+**As an administrator**<br>
+**I want to** be warned if the selected language isnt still prepared to be compiled by the system. 
+**So that** I know if I can create a compilation criteria.
+
+#### _Acceptance test_
+Input | Expected Result
 --- | --- |
-1 | Admin edits exam title, degree, class, date.
-2 | Chooses the code language.
-3 | Chooses Examiners
-4 | Adds exercises
-5 | Imports students
-6 | Imports library.
-7 | Finally saves the exam. 
+Select an unrecognized language| An icon is shown next to the language input text.
 
-Nr | Alternative Flow
+**As an administrator**<br>
+**I want to** want to view all students, exercises and other exam details on the same page. 
+**So that** I avoid changing pages too often.
+
+#### _Acceptance test_
+Input | Expected Result
 --- | --- |
-2 | If the choosen code language isnt recognized by the program a warning/attention icon must be shown.
-5,6 | If the given import isnt valid, a pop-up warning must be shown.
-7 | If any exam characteristic isnt valid, the systems returns to the exam page and a warning pop-up must be shown.
-
-
-# Observations/Constraints
-
+Select Create or Edit Exam| All Exam details must appear on one page only.
 
 
