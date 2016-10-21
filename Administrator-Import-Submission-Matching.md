@@ -5,11 +5,11 @@
 ![examiner_work](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Admin_Import_Match.png?raw=true)
 
 ## User Stories and Acceptance Tests:
-**Assumptions:** The administrator is already loged in!
+**Assumptions:** The administrator is already logged in!
 
 **As an administrator**<br>
 **I want to** See a list of the students with valid submissions after the file import<br>
-**So that** easily see what students have invalid submissions<br>
+**So that** I can easily see what students have invalid submissions<br>
 
 #### _Acceptance test_
 Input | Expected Result
