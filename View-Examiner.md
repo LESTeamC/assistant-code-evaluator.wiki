@@ -37,7 +37,7 @@ Select a examiner from the table and press "delete" button on the bottom of the 
 
 ## Mockup "Delete Examiner"
 
-![delete_examiner](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/DELETE_EXAMINER_POPUP.pdf)
+![delete_examiner](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/DELETE_EXAMINER_POPUP.png?raw=true)
 
 ## User Stories and Acceptance Tests :
 **Assumptions:** The administrator is already logged in and has at least one examiner available in the platform.
