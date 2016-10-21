@@ -1,3 +1,5 @@
+![image](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Create%20Exercise.png?raw=true)
+
 # User Stories
 
 (1) As an Administrator I want to create an exercise. So that I can put use it on an exam.
