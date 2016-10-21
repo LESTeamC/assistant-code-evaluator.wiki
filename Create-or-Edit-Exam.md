@@ -2,9 +2,9 @@
 
 ## Mockup
 
-![Create Exam](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Create%20Exam.png?raw=true)
+![Create Exam](https://github.com/LESTeamC/assistant-code-evaluator/blob/c969b1dfdc06a9e9850c17a682fbb33669e4c3c0/mockups/Create%20Exam.png?raw=true)
 
-![Edit Exam](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Edit%20Exam.png?raw=true)
+![Edit Exam](https://github.com/LESTeamC/assistant-code-evaluator/blob/c969b1dfdc06a9e9850c17a682fbb33669e4c3c0/mockups/Edit%20Exam.png?raw=true)
 
 # User Stories and Acceptence Tests:
 
