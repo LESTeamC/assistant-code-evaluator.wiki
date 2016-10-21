@@ -5,7 +5,7 @@
 ![examiner_home](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Examiner_Home.png?raw=true)
 
 ## User Stories and Acceptance Tests :
-**Assumptions:** The examiner is already loged in!
+**Assumptions:** The examiner is already logged in!
 
 **As an examiner**<br>
 **I want to** see a list with all exercises that are assigned to me when i login<br>
@@ -23,13 +23,13 @@ On the left side of the screen, there is a window with the student's submitted c
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Verify  that there is a Status column on the exercise table| Verification done successfuly.
-Verify  that the already graded exercises are correctly marked as complete| Verification done successfuly.
-Verify  that the exercises that are not graded are correctly marked as incomplete| Verification done successfuly.
+Verify  that there is a Status column on the exercise table| Verification done successfully.
+Verify  that the already graded exercises are correctly marked as complete| Verification done successfully.
+Verify  that the exercises that are not graded are correctly marked as incomplete| Verification done successfully.
 
 **As an examiner**<br>
 **I want to** see the available submissions for each exercise<br>
-**So that** easily select a submission and start grading<br>
+**So that** I can easily select a submission and start grading<br>
 
 #### _Acceptance test_
 Input | Expected Result
@@ -45,6 +45,6 @@ Click one another exercise| The submissions list is refreshed with the submissio
 Input | Expected Result
 --- | --- |
 Click on one exercise that has one or more submissions| The submissions list is filled with the submissions for the selected exercise.
-Verify  that there is a Status column on the submissions table| Verification done successfuly.
-Verify  that the already graded submissions are correctly marked as complete| Verification done successfuly.
+Verify  that there is a Status column on the submissions table| Verification done successfully.
+Verify  that the already graded submissions are correctly marked as complete| Verification done successfully.
 Verify  that the submissions that are not graded are correctly marked as incomplete| Verification done successfuly.
