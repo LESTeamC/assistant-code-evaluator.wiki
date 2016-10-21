@@ -10,8 +10,8 @@
 **Assumptions:** The administrator is already loged in!
 
 **As an administrator**<br>
-**I want to** create new examiners<br>
-**So that** I can add new ones.<br>
+**I want to** create new examiners attributing them a name, username, email and password<br>
+**So that** I can add new examiners' profiles to the platform.<br>
 
 #### _Acceptance test_
 Input | Expected Result
