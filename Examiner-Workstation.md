@@ -102,5 +102,6 @@ Click on the Insert Comment button| A popup is presented without any text.
 Fill the text area with a brief comment and click "Submit"| The popup disappears.
 Click on the Insert Comment button| A popup is presented with the previously inserted text.
 
+## Mockup: Insert Comment
 
 ![comment](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Examiner_Comment_Popup.png?raw=true)
