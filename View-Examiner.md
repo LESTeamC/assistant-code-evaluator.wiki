@@ -8,7 +8,7 @@
 **Assumptions:** The administrator is already logged in.
 
 **As an administrator**<br>
-**I want ** to view the available examiners in the platform by name and username<br>
+**I want** to view the available examiners in the platform by name and username<br>
 **So that** I can delegate one of them to an exam question<br>
 
 #### _Acceptance test_
@@ -17,7 +17,7 @@ Input | Expected Result
 Select option "Examiners - View" in left sidebar.| A table with available examiners sorted by name and username appears.
 
 **As an administrator**<br>
-**I want ** to delete an examiner of the platform<br>
+**I want** to delete an examiner of the platform<br>
 **So that** I can remove it from the available list<br>
 
 #### _Acceptance test_
@@ -26,7 +26,7 @@ Input | Expected Result
 Select a examiner from the table and press "delete" button on the bottom of the screen.| A popup window appears allerting to delete option.
 
 **As an administrator**<br>
-**I want ** to edit the profile of an examiner in the platform<br>
+**I want** to edit the profile of an examiner in the platform<br>
 **So that** I can update his data (username or login)<br>
 
 #### _Acceptance test_
