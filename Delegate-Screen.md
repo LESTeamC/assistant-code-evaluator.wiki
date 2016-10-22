@@ -8,22 +8,22 @@
 **Assumptions:** The administrator is already logged in and has some examiners available.
 
 **As an administrator**<br>
-**I want to** view a table with my exams and respective created questions<br>
-**So that** I can delegate examinaters to questions from an exam<br>
+**I want to** view a table with my exams and respective created exercises<br>
+**So that** I can delegate examinaters to exercises from an exam<br>
 
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Select "Delegate" from sidebar on the left side of the screen.| A table with my exams and created questions appears.
+Select "Delegate" from sidebar on the left side of the screen.| A table with my exams and created exercises appears.
 
 **As an administrator**<br>
 **I want to** select the examiners available to evaluate from a list<br>
-**So that** I can delegate an examiner per exam question<br>
+**So that** I can delegate an examiner per exam exercise<br>
 
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Select a row in the table with an exam and respective question number.| Delegate option in bottom button becomes available to assign a examiner.
+Select a row in the table with an exam and respective exercise number.| Delegate option in bottom button becomes available to assign a examiner.
 
 
 
@@ -33,12 +33,12 @@ Select a row in the table with an exam and respective question number.| Delegate
 
 **As an administrator**<br>
 **I want** to select, by username, a examiner available<br>
-**So that** I can delegate him to a question from an exam<br>
+**So that** I can delegate him to an exercise from an exam<br>
 
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Select in popup window a examiner by his username.| Delegation done successfuly: an examiner becomes associated to one question of an exam.
+Select in popup window a examiner by his username.| Delegation done successfuly: an examiner becomes associated to one exercise of an exam.
 
 
 **As an administrator**<br>
