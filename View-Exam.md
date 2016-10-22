@@ -7,7 +7,7 @@
 ## User Stories and Acceptance Tests :
 
 **As an administrator**<br>
-**I want to** e able to view all exams<br>
+**I want to** be able to view all exams<br>
 **So that** I can preview the finished ones and the ones to be finished<br>
 
 #### _Acceptance test_
