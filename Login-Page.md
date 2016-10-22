@@ -2,7 +2,7 @@
 
 ## Mockup
 
-![General Login](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/LOGIN.pdf)
+![General Login](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/LOGIN.jpg?raw=true)
 
 ## User Story and Acceptance Test :
 
