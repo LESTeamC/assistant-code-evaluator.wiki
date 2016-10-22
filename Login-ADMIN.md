@@ -2,7 +2,7 @@
 
 ## Mockup
 
-![Login_ADMIN](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/LOGIN_ADMIN.pdf)
+![Login_ADMIN](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/LOGIN_ADMIN.jpg?raw=true)
 
 ## User Stories and Acceptance Tests :
 
