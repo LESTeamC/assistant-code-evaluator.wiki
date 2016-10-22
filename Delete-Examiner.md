@@ -5,7 +5,7 @@
 ![admin_import](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/examiner_delete-examiner.png?raw=true)
 
 ## User Stories and Acceptance Tests:
-**Assumptions:** The administrator is already loged in!
+**Assumptions:** The administrator is already logged in!
 
 **As an administrator**<br>
 **I want to** be alerted if I am trying to delete an examiner<br>
