@@ -9,7 +9,7 @@
 
 **As an administrator**<br>
 **I want to** See a list of the students with valid submissions after the file import<br>
-**So that** I can easily see what students have invalid submissions<br>
+**So that** I can easily see which students have invalid submissions<br>
 
 #### _Acceptance test_
 Input | Expected Result
