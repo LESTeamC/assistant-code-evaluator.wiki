@@ -8,7 +8,7 @@
 **Assumptions:** The administrator is already logged in!
 
 **As an administrator**<br>
-**I want to** be warned if the submitted file is doesn’t have the required format<br>
+**I want to** be warned if the submitted file does not have the required format<br>
 **So that** I can correct my mistake and submit a valid file<br>
 
 #### _Acceptance test_
