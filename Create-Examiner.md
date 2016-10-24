@@ -19,7 +19,7 @@ Input | Expected Result
 click on the Create button | warning sign indicating that a new examiner entry has been created.
 
 **As an administrator**<br>
-**I want to** be alerted if the password and confirm password fields do not match<br>
+**I want to** be alerted if the "password" and "confirm password" fields do not match<br>
 **So that** I can prevent this action. <br>
 
 #### _Acceptance test_
