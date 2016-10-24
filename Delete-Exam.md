@@ -8,7 +8,7 @@
 
 **As an administrator**<br>
 **I want to** be able to delete exams<br>
-**So that** I create new ones<br>
+**So that** so I can exclude them from the system<br>
 
 #### _Acceptance test_
 Input | Expected Result
