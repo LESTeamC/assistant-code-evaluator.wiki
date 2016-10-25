@@ -26,7 +26,7 @@ Input | Expected Result
 Click on the edit button | A dialog window appears with two buttons: to confirm or cancel my action.
 
 **As an administrator**<br>
-**I want to** be alerted if I am trying to change the examiner’s info without name and/or username <br>
+**I want to** be alerted if I am trying to change the examiner’s info without name and/or username and/or email <br>
 **So that** I can prevent this action.<br>
 
 #### _Acceptance test_
