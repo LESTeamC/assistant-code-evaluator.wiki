@@ -8,31 +8,41 @@
 
 # User Stories and Acceptence Tests:
 
-**Assumptions:**  The administrator is already logged in! <br> There must be at least one created exam. <br>
+**Assumptions:**  The administrator is already logged in! <br> There must be at least one exam created. <br>
 
 **As an administrator**<br>
-**I want to** to create an exercise. 
-**So that** I can put use it on an exam.
+**I want to** to create an exercise.<br> 
+**So that** I can use it on an exam.
 
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Create Exercise| The Exercise is added to the Exam.
+Select "Exercise - Create" on the left sidebar.| The right side of the window allows you to create an exercise to an Exam.
 
 **As an administrator**<br>
-**I want to** to create various criterias to an exercise. 
+**I want to** to create several criterias to an exercise.<br>
 **So that** the Examiner knows how to evaluate the exercise.
 
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Create Criterias| The Criterias are associated to an Exercise.
+Select "add Criteria" in popup window.| The Criteria becomes associated to an Exercise.
 
 **As an administrator**<br>
-**I want to** to define a Gama-Value to a criteria of an exercise. 
-**So that** the Examiner knows what values he must put whenver evaluating an exercise.
+**I want to** to define a Gama-Value to a criteria of an exercise.<br>
+**So that** the Examiner knows what values he must assign when evaluating an exercise.
 
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Define an integer bigger or equals to 1| The Gama-Value is associated to the Criteria.
+Define an integer bigger or equal to 1 in "Gama-Value" column of the popup window.| The Gama-Value becomes associated to the respective Criteria of an exercise.
+
+**As an administrator**<br>
+**I want to** to define a percentage to an exercise.<br>
+**So that** the Examiner knows the weight of the exercise in the whole exam.
+
+#### _Acceptance test_
+Input | Expected Result
+--- | --- |
+Define an integer percentage value in "Percentage" column of the popup window.| The percentage becomes associated with an exercise.
+
