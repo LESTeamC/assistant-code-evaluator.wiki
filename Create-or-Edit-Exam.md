@@ -11,42 +11,43 @@
 **Assumptions:**  The administrator is already logged in!
 
 **As an administrator**<br>
-**I want to** to create an exam. 
+**I want to** to create an exam.<br>
 **So that** I can have an automatic evaluation.
 
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Create Exam| The Exam is saved and ready to be edited/updated.
+Select "Exam - Create Exam" in left sidebar.| An Exam window appears on the right side of the screen: a new exam is ready to be created.
 
-**Assumptions:**  <br>The administrator is already logged in! <br>There must be an existing exam!
 
+**Assumptions:** The administrator is already logged in! <br>There must be an existing exam!
 
 **As an administrator**<br>
-**I want to** to edit an exam. 
-**So that** I can have an automatic evaluation.
+**I want to** to edit an exam.<br>
+**So that** I can modify it when I want.
 
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-EditExam| The Exam is updated.
+Select "Exam - View Exam" in left sidebar.| An already created Exam appears on the right side of the screen: exam is ready to be updated.
+
 
 **As an administrator**<br>
-**I want to** be warned if the selected language isnt still prepared to be compiled by the system. 
+**I want to** be warned if the selected language is not yet prepared to be compiled by the system.<br>
 **So that** I know if I can create a compilation criteria.
 
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Select an unrecognized language| An icon is shown next to the language input text.
+Select an unrecognized language.| An icon is shown next to the language input text.
 
 **As an administrator**<br>
-**I want to** want to view all students, exercises and other exam details on the same page. 
-**So that** I avoid changing pages too often.
+**I want to** want to view all students, exercises and other exam details on the same page.<br>
+**So that** I can avoid changing pages too often.
 
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Select Create or Edit Exam| All Exam details must appear on one page only.
+Select "Create" or "Edit" - Exam in left sidebar.| All Exam details must appear on one page only, in the right side of the screen.
 
 
