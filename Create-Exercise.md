@@ -38,7 +38,7 @@ Input | Expected Result
 Define an integer bigger or equal to 1 in "Gama-Value" column of the popup window.| The Gama-Value becomes associated to the respective Criteria of an exercise.
 
 **As an administrator**<br>
-**I want to** to define a percentage to an exercise.<br>
+**I want to** define a percentage to an exercise.<br>
 **So that** the Examiner knows the weight of the exercise in the whole exam.
 
 #### _Acceptance test_
@@ -46,3 +46,11 @@ Input | Expected Result
 --- | --- |
 Define an integer percentage value in "Percentage" column of the popup window.| The percentage becomes associated with an exercise.
 
+**As an administrator**<br>
+**I want to** save an exercise.<br>
+**So that** I have the guarantee that I do not lost my work.
+
+#### _Acceptance test_
+Input | Expected Result
+--- | --- |
+Select button "SAVE" in right side of the popup window.| The exercise is saved becoming a part of an exam.
