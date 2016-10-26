@@ -8,13 +8,24 @@
 **Assumptions:** The examiner is already logged in!
 
 **As an examiner**<br>
-**I want to** see a list with all exercises that are assigned to me when i login<br>
+**I want to** see a list with all exercises that are assigned to me when I login<br>
 **So that** I have the information about what exercises I will be grading<br>
 
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
 On the left side of the screen, there is a window with the student's submitted code| Verification done successfuly.
+
+_****As an examiner**<br>**_
+_****I want to** be able to filter my assigned exercises by status and degree<br>**_
+_****So that** Search for my desired exercise efficiently<br>**_
+
+_**#### _Acceptance test_**_
+_**Input | Expected Result**_
+_**--- | --- |**_
+_**On the combobox, select one of the options for status| The list is filtered accordingly.**_
+_**On the degree input field, Insert the name of a degree| The list is filtered accordingly.**_
+
 
 **As an examiner**<br>
 **I want** to see which exercises are already graded<br>
