@@ -16,15 +16,15 @@ Input | Expected Result
 --- | --- |
 On the left side of the screen, there is a window with the student's submitted code| Verification done successfuly.
 
-_****As an examiner**<br>**_
-_****I want to** be able to filter my assigned exercises by status and degree<br>**_
-_****So that** Search for my desired exercise efficiently<br>**_
+> **As an examiner**<br>
+> **I want to** be able to filter my assigned exercises by status and degree<br>
+> **So that** Search for my desired exercise efficiently<br>
 
-_**#### _Acceptance test_**_
-_**Input | Expected Result**_
-_**--- | --- |**_
-_**On the combobox, select one of the options for status| The list is filtered accordingly.**_
-_**On the degree input field, Insert the name of a degree| The list is filtered accordingly.**_
+> #### _Acceptance test_
+> Input | Expected Result
+> --- | --- |**_**_
+> On the combobox, select one of the options for status| The list is filtered accordingly.
+> On the degree input field, Insert the name of a degree| The list is filtered accordingly.
 
 
 **As an examiner**<br>
