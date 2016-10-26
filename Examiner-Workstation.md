@@ -8,7 +8,7 @@
 **Assumptions:** The examiner is already logged in!
 
 **As an examiner**<br>
-**I want to** be able to see the submission’s code on an appropriate window<br>
+**I want to** be able to see the submission’s code on an appropriate window, _**as well as the code output if applied**_<br>
 **So that** I can be able to fill the criteria accordingly<br>
 
 #### _Acceptance test_
@@ -43,7 +43,7 @@ Change the grade of each criteria| The total grade of the submission changes acc
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Verify that all the relevant exercise information is hown on the bottom of the screen| Verification done successfully.
+Verify that all the relevant exercise information is hown on the bottom of the screen _**and the exam information in in the header section**_| Verification done successfully.
 
 **As an examiner**<br>
 **I want to** be able to save my progress<br>
@@ -96,11 +96,7 @@ Click on the home button| The criteria and final score were saved.
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Click on the Insert Comment button| A popup is presented with a text area
-Insert a brief comment and click Cancel| The popup disappears.
-Click on the Insert Comment button| A popup is presented without any text.
-Fill the text area with a brief comment and click "Submit"| The popup disappears.
-Click on the Insert Comment button| A popup is presented with the previously inserted text.
+Insert a comment in the text area for comment and press the Insert Comment button| A popup is presented with the previously inserted text.
 
 ## Mockup: Insert Comment
 
