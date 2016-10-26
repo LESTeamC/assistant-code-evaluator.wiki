@@ -1,8 +1,11 @@
 #Welcome to the assistant-code-evaluator wiki!
 
-Additional Pages:
+Additional Pages: 
 
-[User Stories Description](https://github.com/LESTeamC/assistant-code-evaluator/wiki/User-Stories)
+*  User Stories:
+https://github.com/LESTeamC/assistant-code-evaluator/wiki/User-Stories
+
+[Product Vision](https://github.com/LESTeamC/assistant-code-evaluator/wiki/User-Stories)
 ------
 
 The following table demonstrates our product vision for assistant code:
