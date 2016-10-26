@@ -2,6 +2,8 @@
 
 ## Mockup
 
+![admin_import](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/examiner_edit-examiner-password.png?raw=true)
+
 ![admin_import](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/examiner_edit-examiner.png?raw=true)
 
 ## User Stories and Acceptance Tests:
