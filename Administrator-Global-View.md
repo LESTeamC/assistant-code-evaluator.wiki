@@ -2,7 +2,9 @@
 
 ## Mockup
 
-![examiner_home](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Admin_Global.png?raw=true)
+![admin_global](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Admin_Global.png?raw=true)
+
+![admin_global_popup](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Admin_Global_Sub.png?raw=true)
 
 ## User Stories and Acceptance Tests :
 **Assumptions:** The admin is already logged in!
