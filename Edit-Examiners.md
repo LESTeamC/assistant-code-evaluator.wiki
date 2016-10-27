@@ -2,8 +2,6 @@
 
 ## Mockup
 
-![admin_import](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/examiner_edit-examiner-password.png?raw=true)
-
 ![admin_import](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/examiner_edit-examiner.png?raw=true)
 
 ## User Stories and Acceptance Tests:
@@ -35,3 +33,12 @@ Click on the edit button | A dialog window appears with two buttons: to confirm 
 Input | Expected Result
 --- | --- |
 Click on the edit button | Warning sign appears mentioning the field(s) with no information.
+
+**As an administrator**<br>
+**I want to** be notified by email, as well as the examiner, when the said examiner is edited<br>
+**So that** I have a record of my action and the examiner gets its updated platform credentials.<br>
+
+#### _Acceptance test_
+Input | Expected Result
+--- | --- |
+click on the Edit button with success | email notification sent to both admin and examiner with new examiner's credentials.
