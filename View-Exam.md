@@ -29,7 +29,7 @@ Enter in the platform and is presented a list of exams with the info about them.
 
 **As an administrator**<br>
 **I want to** edit exams<br>
-**So that** I can correct the erros and modify options<br>
+**So that** I can correct the errors and modify options<br>
 
 #### _Acceptance test_
 Input | Expected Result
