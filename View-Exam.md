@@ -2,7 +2,7 @@
 
 ## Mockup
 
-![Login_ADMIN](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/View-Exams.png?raw=true)
+![Login_ADMIN](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/View-Exam.png?raw=true)
 
 ## User Stories and Acceptance Tests :
 
