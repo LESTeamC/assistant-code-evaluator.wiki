@@ -9,9 +9,9 @@
 ## User Stories and Acceptance Tests :
 **Assumptions:** The admin is already logged in!
 
-**As an administratos**<br>
+**As an administrator**<br>
 **I want to** see a list with all exercises and submissions from a selected Exam<br>
-**So that** Have control over the exams grading process<br>
+**So that** Have control over the exams grading process.<br>
 
 #### _Acceptance test_
 Input | Expected Result
@@ -19,9 +19,9 @@ Input | Expected Result
 Select and Exam and press Global View| The screen is presented with a list of the Exam's exercises.
 Select One exercise| The list of submissions is filled with the correct submissions for the exercise.
 
-**As an administratos**<br>
+**As an administrator**<br>
 **I want to** Be able to see the details of a given submission<br>
-**So that** I can control it's grading process<br>
+**So that** I can control it's grading process.<br>
 
 #### _Acceptance test_
 Input | Expected Result
@@ -30,9 +30,9 @@ Select one submission off the submissions' list| The Submission details button i
 Press the Submission details button| An informative popup appears with the correct details of the submission.
 
 
-**As an administratos**<br>
+**As an administrator**<br>
 **I want** to see the grades of a given exam by student and by exercise<br>
-**So that** I can have an overview of the grading process of the exam<br>
+**So that** I can have an overview of the grading process of the exam.<br>
 
 #### _Acceptance test_
 Input | Expected Result
