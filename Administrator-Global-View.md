@@ -11,7 +11,7 @@
 
 **As an administrator**<br>
 **I want to** see a list with all exercises and submissions from a selected Exam<br>
-**So that** Have control over the exams grading process.<br>
+**So that** have control over the exams grading process.<br>
 
 #### _Acceptance test_
 Input | Expected Result
@@ -20,8 +20,8 @@ Select and Exam and press Global View| The screen is presented with a list of th
 Select One exercise| The list of submissions is filled with the correct submissions for the exercise.
 
 **As an administrator**<br>
-**I want to** Be able to see the details of a given submission<br>
-**So that** I can control it's grading process.<br>
+**I want to** be able to see the details of a given submission<br>
+**So that** I can control its grading process.<br>
 
 #### _Acceptance test_
 Input | Expected Result
@@ -37,6 +37,6 @@ Press the Submission details button| An informative popup appears with the corre
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Verify  that there is a grid on the screen with all the grades by student and exercise| Verification done successfully.
-Verify  that the list identifies missing submissions| Verification done successfully.
+Verify that there is a grid on the screen with all the grades by student and exercise| Verification done successfully.
+Verify that the list identifies missing submissions| Verification done successfully.
 
