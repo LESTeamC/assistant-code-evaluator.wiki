@@ -28,7 +28,7 @@ Verify that the question of the exercise is displayed on the top right side of t
 
 **As an examiner**<br>
 **I want to** be able to fill the grading criteria of the selected exercise<br>
-**So that** I can me able to grade the submission<br>
+**So that** I can be able to grade the submission<br>
 
 #### _Acceptance test_
 Input | Expected Result
