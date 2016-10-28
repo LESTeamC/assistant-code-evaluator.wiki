@@ -6,7 +6,7 @@
 
 ![Create Exercise - 2nd Step](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Create%20Exercise%20Step%202.png?raw=true)
 
-# User Stories and Acceptence Tests:
+# User Stories and Acceptance Tests:
 
 **Assumptions:**  The administrator is already logged in! <br> There must be at least one exam created. <br>
 
