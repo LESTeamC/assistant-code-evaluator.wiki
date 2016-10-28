@@ -38,8 +38,8 @@ Enter in the platform and select “EDIT EXAM” on the left bottom side of the 
 
 
 **As an administrator**<br>
-**I want to** import submissions<br>
-**So that** I can have a list of exams.<br>
+**I want to** have an import submissions option<br>
+**So that** I can be redirected to the import screen.<br>
 
 #### _Acceptance test_
 Input | Expected Result
