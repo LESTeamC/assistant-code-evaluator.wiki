@@ -9,7 +9,7 @@
 
 **As an administrator**<br>
 **I want** to view the available examiners in the platform by name and username<br>
-**So that** I can delegate one of them to an exam question<br>
+**So that** I can further, manage them, delegating to an exam question.<br>
 
 #### _Acceptance test_
 Input | Expected Result
@@ -18,7 +18,7 @@ Select option "Examiners - View" in left sidebar.| A table with available examin
 
 **As an administrator**<br>
 **I want** to delete an examiner of the platform<br>
-**So that** I can remove it from the available list<br>
+**So that** I can remove it from the available list.<br>
 
 #### _Acceptance test_
 Input | Expected Result
@@ -27,7 +27,7 @@ Select a examiner from the table and press "delete" button on the bottom of the 
 
 **As an administrator**<br>
 **I want** to edit the profile of an examiner in the platform<br>
-**So that** I can update his data (username or login)<br>
+**So that** I can update his data (username or login).<br>
 
 #### _Acceptance test_
 Input | Expected Result
@@ -44,7 +44,7 @@ Select a examiner from the table and press "delete" button on the bottom of the 
 
 **As an administrator**<br>
 **I want to** be alerted if I am trying to delete an examiner<br>
-**So that** I can prevent this action or execute it, if my intention<br>
+**So that** I can prevent this action or execute it, if my intention.<br>
 
 #### _Acceptance test_
 Input | Expected Result
