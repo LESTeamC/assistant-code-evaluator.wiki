@@ -8,8 +8,8 @@
 **Assumptions:** The examiner is already logged in!
 
 **As an examiner**<br>
-**I want to** be able to see the submission’s code on an appropriate window, _**as well as the code output if applied**_<br>
-**So that** I can be able to fill the criteria accordingly<br>
+**I want to** be able to see the submission’s code on an appropriate window, as well as the code output if applied<br>
+**So that** I can be able to fill the criteria accordingly.<br>
 
 #### _Acceptance test_
 Input | Expected Result
