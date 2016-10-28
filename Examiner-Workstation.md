@@ -97,7 +97,3 @@ Click on the home button| The criteria and final score were saved.
 Input | Expected Result
 --- | --- |
 Insert a comment in the text area for comment and press the Insert Comment button| A popup is presented with the previously inserted text.
-
-## Mockup: Insert Comment
-
-![comment](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Examiner_Comment_Popup.png?raw=true)
