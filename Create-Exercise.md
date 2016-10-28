@@ -54,3 +54,12 @@ Define an integer percentage value in "Percentage" column of the popup window.| 
 Input | Expected Result
 --- | --- |
 Select button "SAVE" in right side of the popup window.| The exercise is saved becoming a part of an exam.
+
+**As an administrator**<br>
+**I want to** submit the libraries of my exercise.<br>
+**So that** the Examiner can Compile and Execute exercise.
+
+#### _Acceptance test_
+Input | Expected Result
+--- | --- |
+Select button "IMPORT LIBRARY" in the window.| The ZIP is saved in the database, associated to the exercise.
