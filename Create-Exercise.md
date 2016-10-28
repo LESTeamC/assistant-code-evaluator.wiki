@@ -63,3 +63,13 @@ Select button "SAVE" in right side of the popup window.| The exercise is saved b
 Input | Expected Result
 --- | --- |
 Select button "IMPORT LIBRARY" in the window.| The ZIP is saved in the database, associated to the exercise.
+
+
+**As an administrator**<br>
+**I want to** submit the students.<br>
+**So that** the Examiner evaluate them.
+
+#### _Acceptance test_
+Input | Expected Result
+--- | --- |
+Select button "IMPORT Students" in the window.| The CSV containning the students is saved in the database, associated to the exercise.
