@@ -29,13 +29,13 @@ Input | Expected Result
 Select "add Criteria" in popup window.| The Criteria becomes associated to an Exercise.
 
 **As an administrator**<br>
-**I want to** to define a Gama-Value to a criteria of an exercise.<br>
+**I want to** to define a Range to a criteria of an exercise.<br>
 **So that** the Examiner knows what values he must assign when evaluating an exercise.
 
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Define an integer bigger or equal to 1 in "Gama-Value" column of the popup window.| The Gama-Value becomes associated to the respective Criteria of an exercise.
+Define an integer bigger or equal to 1 in "Range" column of the popup window.| The "Range" becomes associated to the respective Criteria of an exercise.
 
 **As an administrator**<br>
 **I want to** define a percentage to an exercise.<br>
