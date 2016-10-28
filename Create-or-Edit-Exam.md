@@ -33,15 +33,6 @@ Select "Exam - View Exam" in left sidebar.| An already created Exam appears on t
 
 
 **As an administrator**<br>
-**I want to** be warned if the selected language is not yet prepared to be compiled by the system.<br>
-**So that** I know if I can create a compilation criteria.
-
-#### _Acceptance test_
-Input | Expected Result
---- | --- |
-Select an unrecognized language.| An icon is shown next to the language input text.
-
-**As an administrator**<br>
 **I want to** want to view all students, exercises and other exam details on the same page.<br>
 **So that** I can avoid changing pages too often.
 
