@@ -50,3 +50,33 @@ Select a examiner from the table and press "delete" button on the bottom of the 
 Input | Expected Result
 --- | --- |
 A popup window appears when pressing "delete" button.| Two options become available: yes or no.
+
+
+## Mockups "Edit Examiner"
+
+![edit_examiner](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/examiner_edit-examiner.png?raw=true)
+
+## User Stories and Acceptance Tests :
+**Assumptions:** The administrator is already logged in and has at least one examiner available in the platform.
+
+**As an administrator**<br>
+**I want to** be alerted if I am trying to change the examiner's info without name and/or username and/or email<br>
+**So that** I can prevent this action.<br>
+
+#### _Acceptance test_
+Input | Expected Result
+--- | --- |
+Click on "EDIT" button.| Warning sign appears mentioning the filed(s) with no information.
+
+<br>
+
+![edit_examiner_password](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/examiner_edit-examiner-password.png?raw=true)
+
+**As an administrator**<br>
+**I want to** be alerted if I am trying to change the password of an examiner<br>
+**So that** I can prevent this action or execute it, if my intention.<br>
+
+#### _Acceptance test_
+Input | Expected Result
+--- | --- |
+Click on "EDIT" button.| A dialog window appears with two buttons: to confirm or cancel my action.
