@@ -18,32 +18,24 @@ Select one submission from the Home Screen and press Select| The Workstation scr
 Verify  that there is a text area with the submission code| Verification done successfully.
 
 **As an examiner**<br>
-**I want to** be able to see the question of the exercise<br>
-**So that** I be reminded of what the exercise demands<br>
+**I want to** to see the question and fill the grading criteria of the selected exercise<br>
+**So that** I can be able to grade the submission.<br>
 
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Verify that the question of the exercise is displayed on the top right side of the screen| Verification successfully.
-
-**As an examiner**<br>
-**I want to** be able to fill the grading criteria of the selected exercise<br>
-**So that** I can be able to grade the submission<br>
-
-#### _Acceptance test_
-Input | Expected Result
---- | --- |
+Verify that the question of the exercise belong to it| Verification done successfully.
 Verify that the different criteria belong to the exercise| Verification done successfully.
 Change the grade of each criteria| The total grade of the submission changes accordingly.
 
 **As an examiner**<br>
 **I want to** see all the information about the submission, like the student and exam information<br>
-**So that** I can have context about the submission<br>
+**So that** I can have context about the submission.<br>
 
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Verify that all the relevant exercise information is hown on the bottom of the screen _**and the exam information in in the header section**_| Verification done successfully.
+Verify that all the relevant exercise information is on the bottom of the screen _**and the exam information in in the header section**_| Verification done successfully.
 
 **As an examiner**<br>
 **I want to** be able to save my progress<br>
@@ -54,7 +46,7 @@ Input | Expected Result
 --- | --- |
 Grade the exam| The Grade is displayed on the screen.
 Press the "Save" button| A message is displayed showing the submission was saved successfully.
-Return to the Dashboard screen| The information displayed on the exercise and submission list reflect the grade that was gived and saved.
+Return to the Dashboard screen| The information displayed on the exercise and submission list reflect the grade that was given and saved.
 Return to the Workstation by selecting the same submission| The grade did not change to it's original state.
 
 **As an examiner**<br>
