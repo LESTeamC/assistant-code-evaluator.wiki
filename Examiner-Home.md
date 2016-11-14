@@ -27,16 +27,6 @@ On the combobox, select one of the options for status| The list is filtered acco
 On the degree input field, Insert the name of a degree| The list is filtered accordingly.
 
 
-**As an examiner**<br>
-**I want** to see which exercises are already graded<br>
-**So that** I can easily determine what exercises are in need of grading<br>
-
-#### _Acceptance test_
-Input | Expected Result
---- | --- |
-Verify  that there is a Status column on the exercise table| Verification done successfully.
-Verify  that the already graded exercises are correctly marked as complete| Verification done successfully.
-Verify  that the exercises that are not graded are correctly marked as incomplete| Verification done successfully.
 
 **As an examiner**<br>
 **I want to** see the available submissions for each exercise<br>
@@ -49,8 +39,8 @@ Click on one of the exercises| The submissions list is filled with the submissio
 Click one another exercise| The submissions list is refreshed with the submissions for the selected exercise.
 
 **As an examiner**<br>
-**I want to** see which submissions are already graded<br>
-**So that** I can direct my work to ungraded submissions<br>
+**I want to** see which submissions and/or exercises are already graded<br>
+**So that** I can easily determine which exercises and/or submissions are in need of grading<br>
 
 #### _Acceptance test_
 Input | Expected Result
@@ -59,3 +49,5 @@ Click on one exercise that has one or more submissions| The submissions list is 
 Verify  that there is a Status column on the submissions table| Verification done successfully.
 Verify  that the already graded submissions are correctly marked as complete| Verification done successfully.
 Verify  that the submissions that are not graded are correctly marked as incomplete| Verification done successfuly.
+Verify  that the already graded exercises are correctly marked as complete| Verification done successfully.
+Verify  that the exercises that are not graded are correctly marked as incomplete| Verification done successfully.
