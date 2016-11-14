@@ -17,14 +17,6 @@ Input | Expected Result
 Import a valid file| The matching screen is presented.
 On the matching screen, verify the following criteria: Lines without a student name (has file, but student was not imported in CSV) are marked red; Lines without submission (student did not submit file) are marked red; Lines with name and submission are not marked red| Verification is done successfully.
 
-**As an administrator**<br>
-**I want to** Be able to submit the archived file with submissions, or cancel my actions<br>
-**So that** I can correct my actions and notice mistakes.<br>
-
-#### _Acceptance test_
-Input | Expected Result
---- | --- |
-Click on the cancel button| The home screen is presented
 
 **As an administrator**<br>
 **I want to** upload a .zip file with .c files on the platform<br>
