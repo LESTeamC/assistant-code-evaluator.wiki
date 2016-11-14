@@ -37,17 +37,6 @@ Input | Expected Result
 --- | --- |
 Verify that all the relevant exercise information is on the bottom of the screen _**and the exam information in in the header section**_| Verification done successfully.
 
-**As an examiner**<br>
-**I want to** be able to save my progress<br>
-**So that** I avoid the risk of losing my work, as well as continue grading another time<br>
-
-#### _Acceptance test_
-Input | Expected Result
---- | --- |
-Grade the exam| The Grade is displayed on the screen.
-Press the "Save" button| A message is displayed showing the submission was saved successfully.
-Return to the Dashboard screen| The information displayed on the exercise and submission list reflect the grade that was given and saved.
-Return to the Workstation by selecting the same submission| The grade did not change to it's original state.
 
 **As an examiner**<br>
 **I want to** be able to navigate to my home dashboard<br>
@@ -59,7 +48,7 @@ Input | Expected Result
 Click on the Home icon| The Dashboard screen is presented.
 
 **As an examiner**<br>
-**I want to** be able to navigate to the previous and next exercise from the list<br>
+**I want to** be able to navigate to the previous and next exercise from the list, while saving my progress<br>
 **So that** I have a continuous workflow, while examining<br>
 
 #### _Acceptance test_
@@ -69,6 +58,7 @@ Click on the "Right" arrow button| The following submission is presented.
 Click on the "Left" arrow button| The previous submission is presented.
 Navigate to the first submission| The "Left" arrow button is disabled.
 Navigate to the last submission| The "Right" arrow button is disabled.
+
 
 **As an examiner**<br>
 **I want to** save my progress every time I navigate away from the submission screen.<br>
