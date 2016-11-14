@@ -15,15 +15,5 @@
 Input | Expected Result
 --- | --- |
 Click on the Import Button| A popup is presented with the computer directories
-Select a file with an invalid extension and submit it| A message is shown on the screen informing of the invalid submission.
-
-
-**As an administrator**<br>
-**I want to** Be able to select a .zip file from my computer<br>
-**So that** I can submit the students' submissions<br>
-
-#### _Acceptance test_
-Input | Expected Result
---- | --- |
-Click on the Import Button| A popup is presented with the computer directories
+Select a file with an invalid extension and submit it| A message is shown on the screen informing of the invalid submission
 Select a file with an .zip extension and submit it| The matching screen is presented
