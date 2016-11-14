@@ -14,6 +14,7 @@
 Input | Expected Result
 --- | --- |
 Enter in the platform and is presented a list of exams with the info about them.| Several options are available for exam treatment.
+Enter in the platform and select “EDIT EXAM” on the left bottom side of the screen.| By clicking the button I want to be redirect to the Edit Exam page.
 
 
 **As an administrator**<br>
@@ -24,17 +25,6 @@ Enter in the platform and is presented a list of exams with the info about them.
 Input | Expected Result
 --- | --- |
 Enter in the platform and is presented a list of exams with the info about them.| By clicking the title on the list I want the exams to be present in the order that it is selected.
-
-
-
-**As an administrator**<br>
-**I want to** edit exams<br>
-**So that** I can correct the errors and modify options<br>
-
-#### _Acceptance test_
-Input | Expected Result
---- | --- |
-Enter in the platform and select “EDIT EXAM” on the left bottom side of the screen.| By clicking the button I want to be redirect to the Edit Exam page.
 
 
 **As an administrator**<br>
