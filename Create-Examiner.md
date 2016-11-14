@@ -28,7 +28,7 @@ Input | Expected Result
 click on the Create button with different inputs on the password and confirm password fields | warning sign mentioning the field do not match.
 
 **As an administrator**<br>
-**I want to** be notified by email, as well as the examiner, when the said examiner is created<br>
+**I want to** be notified by email, as well as the examiner, when the said examiner is created/edited<br>
 **So that** I have a record of my action and the examiner gets its platform credentials.<br>
 
 #### _Acceptance test_
