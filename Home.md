@@ -1,5 +1,9 @@
 #Welcome to the assistant-code-evaluator wiki!
 
+# Jenkins:
+
+http://les16c.fe.up.pt:8080/
+
 Additional Pages: 
 
 *  User Stories:
