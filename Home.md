@@ -7,6 +7,20 @@ http://les16c.fe.up.pt:8080/
 username: lesteamc<br>
 password: lesteamc2016
 
+# Staging Server (For Acceptance Testing)
+
+http://les16c.fe.up.pt/login
+
+There are two login modules available (Administrator and Examiner).
+
+**Credentials for Examiner Login**
+username: up2011765544
+password: admin
+
+**Credentials for Admin Login**
+username: operations
+password: operations
+
 Additional Pages: 
 
 *  User Stories:
