@@ -4,6 +4,9 @@
 
 http://les16c.fe.up.pt:8080/
 
+username: lesteamc
+password: lesteamc2016
+
 Additional Pages: 
 
 *  User Stories:
