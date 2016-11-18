@@ -4,7 +4,7 @@
 
 http://les16c.fe.up.pt:8080/
 
-username: lesteamc
+username: lesteamc<br>
 password: lesteamc2016
 
 Additional Pages: 
