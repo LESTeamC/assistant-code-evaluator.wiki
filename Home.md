@@ -1,6 +1,6 @@
 #Welcome to the assistant-code-evaluator wiki!
 
-# Jenkins:
+# Jenkins Access
 
 http://les16c.fe.up.pt:8080/
 
@@ -35,3 +35,7 @@ The following table demonstrates our product vision for assistant code:
 
 Also available in .pdf format at : [TheProductVisionBoard_TeamC](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/Product%20Vision/TheProductVisionBoard_TeamC.pdf)
 
+# Mockups
+
+For the different mockups designed for user stories, please navigate through the pages available in the right bar.<br>
+Each page has the name of the main features developed for Assistant Code Evaluator: please select one to more information (e.g. acceptance tests).
