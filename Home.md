@@ -13,13 +13,13 @@ http://les16c.fe.up.pt/login
 
 There are two login modules available (Administrator and Examiner).
 
-**Credentials for Examiner Login**
-username: up2011765544
-password: admin
+**Credentials for Examiner Login**<br>
+username: up2011765544<br>
+password: admin<br>
 
-**Credentials for Admin Login**
-username: operations
-password: operations
+**Credentials for Admin Login**<br>
+username: operations<br>
+password: operations<br>
 
 Additional Pages: 
 
