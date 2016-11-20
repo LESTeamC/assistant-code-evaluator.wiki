@@ -14,7 +14,7 @@
 Input | Expected Result
 --- | --- |
 Enter in the platform and is presented a list of exams with the info about them.| Several options are available for exam treatment.
-Enter in the platform and select “EDIT EXAM” on the left bottom side of the screen.| By clicking the button I want to be redirect to the Edit Exam page.
+Enter in the platform and select “VIEW EXAM” on the left bottom side of the screen.| By clicking the button I want to be redirect to the View Exam page, where he can update it.
 
 
 **As an administrator**<br>
