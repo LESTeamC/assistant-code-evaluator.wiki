@@ -7,6 +7,7 @@
 ## User Stories and Acceptance Tests:
 **Assumptions:** The examiner is already logged in!
 
+_PV 13.1_<br>
 **As an examiner**<br>
 **I want to** be able to see the submission’s code on an appropriate window, as well as the code output if applied<br>
 **So that** I can be able to fill the criteria accordingly.<br>
@@ -17,6 +18,7 @@ Input | Expected Result
 Select one submission from the Home Screen and press Select| The Workstation screen is presented.
 Verify  that there is a text area with the submission code| Verification done successfully.
 
+_PV 13.2_<br>
 **As an examiner**<br>
 **I want to** to see the question and fill the grading criteria of the selected exercise<br>
 **So that** I can be able to grade the submission.<br>
@@ -28,6 +30,7 @@ Verify that the question of the exercise belong to it| Verification done success
 Verify that the different criteria belong to the exercise| Verification done successfully.
 Change the grade of each criteria| The total grade of the submission changes accordingly.
 
+_PV 13.5_<br>
 **As an examiner**<br>
 **I want to** see all the information about the submission, like the student and exam information<br>
 **So that** I can have context about the submission.<br>
@@ -37,7 +40,7 @@ Input | Expected Result
 --- | --- |
 Verify that all the relevant exercise information is on the bottom of the screen _**and the exam information in in the header section**_| Verification done successfully.
 
-
+_PV 13.4_<br>
 **As an examiner**<br>
 **I want to** be able to navigate to my home dashboard<br>
 **So that** I can select another submission from the list.<br>
@@ -47,6 +50,7 @@ Input | Expected Result
 --- | --- |
 Click on the Home icon| The Dashboard screen is presented.
 
+_PV 13.6_<br>
 **As an examiner**<br>
 **I want to** be able to navigate to the previous and next exercise from the list, while saving my progress<br>
 **So that** I have a continuous workflow, while examining<br>
@@ -59,7 +63,7 @@ Click on the "Left" arrow button| The previous submission is presented.
 Navigate to the first submission| The "Left" arrow button is disabled.
 Navigate to the last submission| The "Right" arrow button is disabled.
 
-
+_PV 13.7_<br>
 **As an examiner**<br>
 **I want to** save my progress every time I navigate away from the submission screen.<br>
 **So that** I never lose my progress<br>
@@ -71,6 +75,7 @@ Click on the "Right" arrow button| The criteria and final score were saved.
 Click on the "Left" arrow button| The criteria and final score were saved.
 Click on the home button| The criteria and final score were saved.
 
+_PV 13.3_<br>
 **As an examiner**<br>
 **I want to** be able to insert a plain text commentary to each submission<br>
 **So that** I can have context when consulting the submission later.<br>
