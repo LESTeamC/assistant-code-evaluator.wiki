@@ -57,4 +57,4 @@ Click on "EDIT" button.| A dialog window appears with two buttons: to confirm or
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-A popup window appears when pressing "delete" button.| Two options become available: yes or no.
+Click "delete" button on the bottom of "View Examiners" screen.| A pop-up window appears with two available options: yes or no.
