@@ -1,5 +1,10 @@
 #Welcome to the assistant-code-evaluator wiki!
 
+Our email:
+
+assistantcodevaluator@gmail.com
+
+
 # Jenkins Access
 
 http://les16c.fe.up.pt:8080/
