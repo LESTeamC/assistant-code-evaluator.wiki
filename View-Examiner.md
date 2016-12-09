@@ -7,6 +7,7 @@
 ## User Stories and Acceptance Tests :
 **Assumptions:** The administrator is already logged in.
 
+_PV 12.4_<br>
 **As an administrator**<br>
 **I want** to view the available examiners in the platform by name and username<br>
 **So that** I can further, manage them, delegating to an exam question.<br>
@@ -20,6 +21,7 @@ Select option "Examiners - View" in left sidebar.| A table with available examin
 
 ![edit_examiner](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/examiner_edit-examiner.png?raw=true)
 
+_PV 12.1_<br>
 **As an administrator**<br>
 **I want** to edit the profile of an examiner in the platform<br>
 **So that** I can update his data (username or login).<br>
@@ -34,6 +36,7 @@ Select a examiner from the table and press "Edit" button on the bottom of the sc
 **Assumptions:** The administrator is already logged in and has at least one examiner available in the platform.
 <br>
 
+_PV 12.2_<br>
 **As an administrator**<br>
 **I want to** be alerted if I am trying to change the password of an examiner<br>
 **So that** I can prevent this action or execute it, if my intention.<br>
@@ -50,6 +53,7 @@ Click on "EDIT" button.| A dialog window appears with two buttons: to confirm or
 ## User Stories and Acceptance Tests:
 **Assumptions:** The administrator is already logged in and has at least one examiner available in the platform.
 
+_PV 12.6_<br>
 **As an administrator**<br>
 **I want to** be alerted if I am trying to delete an examiner<br>
 **So that** I can prevent this action or execute it, if my intention.<br>
