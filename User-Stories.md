@@ -5,7 +5,6 @@ This page contains the mockups and acceptence test per user story,
 
 Use Case | User | Page
 --- | --- | ---|
-Import Submission | Administrator | [Go to page!](https://github.com/LESTeamC/assistant-code-evaluator/wiki/Administrator-Import-Submission)
 Import Submission Matching | Administrator | [Go to page!](https://github.com/LESTeamC/assistant-code-evaluator/wiki/Administrator-Import-Submission-Matching)
 Create Examiner | Administrator | [Go to page!](https://github.com/LESTeamC/assistant-code-evaluator/wiki/Create-Examiner)
 Create/Edit Exam | Administrator | [Go to page!](https://github.com/LESTeamC/assistant-code-evaluator/wiki/Create-or-Edit-Exam)
