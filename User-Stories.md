@@ -21,8 +21,6 @@ Login Admin | Administrator | [Go to page!](https://github.com/LESTeamC/assistan
 Login Page | Administrator | [Go to page!](https://github.com/LESTeamC/assistant-code-evaluator/wiki/Login-Page)
 View Exam | Administrator | [Go to page!](https://github.com/LESTeamC/assistant-code-evaluator/wiki/View-Exam)
 View Examiner | Administrator | [Go to page!](https://github.com/LESTeamC/assistant-code-evaluator/wiki/View-Examiner)
-View Examiners | Administrator | [Go to page!](https://github.com/LESTeamC/assistant-code-evaluator/wiki/View-Examiners)
-
 
 
 
