@@ -18,7 +18,7 @@ On the left side of the screen, there is a window with the student's submitted c
 
 **As an examiner**<br>
 **I want to** be able to filter my assigned exercises by status and degree<br>
-**So that** Search for my desired exercise efficiently<br>
+**So that** search for my desired exercise efficiently<br>
 
 #### _Acceptance test_
 Input | Expected Result
