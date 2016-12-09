@@ -1,6 +1,6 @@
 # View Examiner Option Screen
 
-## Mockup
+## Mockup "View Examiners"
 
 ![view_examiner](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/VIEW_EXAMINER.png?raw=true)
 
@@ -16,14 +16,9 @@ Input | Expected Result
 --- | --- |
 Select option "Examiners - View" in left sidebar.| A table with available examiners sorted by name and username appears.
 
-**As an administrator**<br>
-**I want** to delete an examiner of the platform<br>
-**So that** I can remove it from the available list.<br>
+## Mockups "Edit Examiner"
 
-#### _Acceptance test_
-Input | Expected Result
---- | --- |
-Select a examiner from the table and press "delete" button on the bottom of the screen.| A popup window appears allerting to delete option.
+![edit_examiner](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/examiner_edit-examiner.png?raw=true)
 
 **As an administrator**<br>
 **I want** to edit the profile of an examiner in the platform<br>
@@ -32,29 +27,7 @@ Select a examiner from the table and press "delete" button on the bottom of the 
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Select a examiner from the table and press "delete" button on the bottom of the screen.| Redirected to new window where can update username and login of the selected examiner.
-
-
-## Mockup "Delete Examiner"
-
-![delete_examiner](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/DELETE_EXAMINER_POPUP.png?raw=true)
-
-## User Stories and Acceptance Tests :
-**Assumptions:** The administrator is already logged in and has at least one examiner available in the platform.
-
-**As an administrator**<br>
-**I want to** be alerted if I am trying to delete an examiner<br>
-**So that** I can prevent this action or execute it, if my intention.<br>
-
-#### _Acceptance test_
-Input | Expected Result
---- | --- |
-A popup window appears when pressing "delete" button.| Two options become available: yes or no.
-
-
-## Mockups "Edit Examiner"
-
-## User Stories and Acceptance Tests :
+Select a examiner from the table and press "Edit" button on the bottom of the screen.| Redirected to new window where can update data of the selected examiner.
 
 ![edit_examiner_password](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/examiner_edit-examiner-password.png?raw=true)
 
@@ -69,3 +42,19 @@ A popup window appears when pressing "delete" button.| Two options become availa
 Input | Expected Result
 --- | --- |
 Click on "EDIT" button.| A dialog window appears with two buttons: to confirm or cancel my action.
+
+## Mockup "Delete Examiner"
+
+![delete_examiner](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/DELETE_EXAMINER_POPUP.png?raw=true)
+
+## User Stories and Acceptance Tests:
+**Assumptions:** The administrator is already logged in and has at least one examiner available in the platform.
+
+**As an administrator**<br>
+**I want to** be alerted if I am trying to delete an examiner<br>
+**So that** I can prevent this action or execute it, if my intention.<br>
+
+#### _Acceptance test_
+Input | Expected Result
+--- | --- |
+A popup window appears when pressing "delete" button.| Two options become available: yes or no.
