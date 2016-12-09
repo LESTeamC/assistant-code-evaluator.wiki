@@ -7,6 +7,7 @@
 ## User Stories and Acceptance Tests:
 **Assumptions:** The administrator is already logged in!<br>
 
+_PV 4.1_<br>
 **As an administrator**<br>
 **I want to** upload a .zip file with .c files on the platform and be warned if it does not have the required format<br>
 **So that** I have all the correct exams within the file available on the platform.<br>
@@ -26,6 +27,7 @@ Click on the confirmation button| The home screen is presented. The file was suc
 ## User Stories and Acceptance Tests:
 **Assumptions:** The administrator is already logged in!
 
+_PV 4.2_<br>
 **As an administrator**<br>
 **I want to** See a list of the students with valid submissions after the file import<br>
 **So that** I can easily see which students have invalid submissions<br>
