@@ -6,6 +6,7 @@
 
 ## User Stories and Acceptance Tests :
 
+_PV 5.2_<br>
 **As an administrator**<br>
 **I want to** be able to delete exams<br>
 **So that** so I can exclude them from the system<br>
