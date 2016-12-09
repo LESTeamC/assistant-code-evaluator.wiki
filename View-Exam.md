@@ -6,6 +6,7 @@
 
 ## User Stories and Acceptance Tests :
 
+_PV 3.2_<br>
 **As an administrator**<br>
 **I want to** be able to view all exams<br>
 **So that** I can preview the finished ones and the ones to be finished<br>
@@ -16,7 +17,7 @@ Input | Expected Result
 Enter in the platform and is presented a list of exams with the info about them.| Several options are available for exam treatment.
 Enter in the platform and select “VIEW EXAM” on the left bottom side of the screen.| By clicking the button I want to be redirect to the View Exam page, where he can update it.
 
-
+_PV 3.3_<br>
 **As an administrator**<br>
 **I want to** order the exams by name, date or status<br>
 **So that** I can preview the finished ones and the ones to be finished, the most recents or search for especific ones<br>
@@ -26,7 +27,7 @@ Input | Expected Result
 --- | --- |
 Enter in the platform and is presented a list of exams with the info about them.| By clicking the title on the list I want the exams to be present in the order that it is selected.
 
-
+_PV 3.1_<br>
 **As an administrator**<br>
 **I want to** have an import submissions option<br>
 **So that** I can be redirected to the import screen.<br>
