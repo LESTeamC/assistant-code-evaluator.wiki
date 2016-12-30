@@ -28,17 +28,89 @@ _As an administrator I want to be able to delete exams So that I can exclude the
 ![Delete Exam Tutoriakl](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/deleteExam.gif?raw=true)
 
 
-#Have a Global View of an Exam#
+#Global View of an Exam#
+_As an administrator. I want to view a table with my exams, respective created questions and assigned examiners. So that I can delegate exams to the examiners available._
+
+**First**, select the “View Exams” button locate in the left part of the screen. 
+
+**Then**, select an exam and click the “Global View” button. 
+
+**Then**, you can view all the exercises’ assigned Examiners and each student’s grades.
+
+![Global View Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/globalView.gif?raw=true)
+
 
 #Export Grades# 
 
 #Import Submissions# 
+_As an administrator I want to have an import submissions option So that I can be redirected to the import screen._ 
+
+**First**, select the “View Exams” button locate in the left part of the screen. 
+
+**Then**, select an exam and click the “Import Submissions” button.
+
+**Then**, click on the “Import Submissions” button and select a ZIP file containing all students’ submissions.
+
+**Then**, selecting the ZIP file a table is presented containing all students’ submissions
+
+**Notice**: 
+
+•	Each file must have the following syntax: “[username]_[exercise name]”. 
+
+•	If a student is already present in the database and has the exam’s exercises already assigned to him, the column “Name” will have the student’s name and each exercises’ column will have a green icon. 
+
+•	If a student is not already stored at the database, it will appear in a red color. Consequently, that student will be automatically created. 
+
+•	If a student has not the exercise already assigned to him, a red icon will be shown in the exercise’s column. Consequently, the system will automatically assign the exercise to the student. 
+
+•	After importing the submissions, the system will automatically compile and execute each submission asynchronously. 
+
+![Import Submissions Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/importSubmissions.gif?raw=true)
 
 #Create Examiner# 
+_As an administrator. I want to create new examiners attributing them a name, username, email and password. So that I can add new examiners' profiles to the platform._
+
+**First**, select the “Create Examiner” button located in the left part of the screen.
+
+**Then**, write the Name, Username, Email, and Password of the desired examiner. Click the “Create” button to create the examiner.
+
+**Notice:**
+
+•	The username must be unique. 
+
+•	After creating an examiner, a registration notification will be sent to the examiner’s email. 
+
+![Create Examiner Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/createExaminer.gif?raw=true)
+
 
 #Edit Examiner# 
 
 #Delegate Exercise to Examiner# 
 
 ##Examiner## 
-Evaluate Exercise; (com P) (edited)
+
+###Evaluate Exercise###
+_As an examiner I want to be able to see the question and fill the grading criteria of the selected exercise So that I can be able to grade the submission._
+
+**First**, as an examiner login in the Examiners Login Page. 
+
+**Then**, select an exercise and a student submission. 
+
+**Notice:**
+
+•	When selecting an exercise, you can filter the results by choosing the exam Status (“Open/Closed”) and by degree. 
+
+•	When selecting a student submission, some may be already evaluated with an assigned grade. After evaluated a student submission changes from “Open” status to “Closed”. 
+
+**Then**, the selected student submission is presented showing his code in the “Submission Code” label and the output of the submission in the “Code Output” label. With this two labels, you can assign a grade for each criteria.
+After assigning the grade click on the “Save Evaluation” button.
+
+**Notice:**
+
+•	The student submission code, after compilation and execution, its output is presented in the “Code Output” label. If some error occurs on compilation or execution the error will also be presented in the code output. 
+
+•	You are not obliged to comment each student submission. 
+
+•	After filling the criteria, the final grade is presented in percentage and value (out of 20). 
+
+![Evaluate Exercise Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/evaluateExercise.gif?raw=true)
