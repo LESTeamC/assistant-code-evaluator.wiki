@@ -107,7 +107,7 @@ After assigning the grade click on the “Save Evaluation” button.
 
 **Notice:**
 
-•	The student submission code, after compilation and execution, its output is presented in the “Code Output” label. If some error occurs on compilation or execution the error will also be presented in the code output. 
+•	The student submission code, after compilation and execution, and its output are presented in the “Code Output” label. If some error occurs on compilation or execution the error will also be presented in the code output. 
 
 •	You are not obliged to comment each student submission. 
 
