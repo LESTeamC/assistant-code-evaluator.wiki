@@ -12,7 +12,7 @@ _As an Administrator I want to edit an exam. So that I can modify it when I want
 
 **Then**, select an exam and click the “Edit” button.
 
-Then, you can edit the exam’s Name, Degree, Couse, Code Language, Date, and each exercises’ degree weight. Click the “Submit” button to save all changes.
+**Then**, you can edit the exam’s Name, Degree, Couse, Code Language, Date, and each exercises’ degree weight. Click the “Submit” button to save all changes.
 
 ![Edit Exam Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/editExam.gif?raw=true)
 
