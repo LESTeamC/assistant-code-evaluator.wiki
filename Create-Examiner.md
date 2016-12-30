@@ -17,7 +17,8 @@ _PV 7.1_<br>
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-click on the Create button | warning sign indicating that a new examiner entry has been created.
+Select "Examiners -  Create" option in sidebar | Screen for new examiners creation appears with a form to be fulfill.
+Click on the Create button | Warning sign indicating that a new examiner entry has been created.
 
 _PV 7.2_<br>
 **As an administrator**<br>
@@ -27,7 +28,7 @@ _PV 7.2_<br>
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-click on the Create button with different inputs on the password and confirm password fields | warning sign mentioning the field do not match.
+Insert a password in "password" field and a different password in "confirm password" field. Click Create button| Alert appears mentioning the fields do not match.
 
 _PV 7.3_<br>
 **As an administrator**<br>
@@ -37,4 +38,4 @@ _PV 7.3_<br>
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-click on the Create button with success | email notification sent to both admin and examiner with new examiner's credentials.
+Insert all the mandatory fields in the form, then click on the Create button with success | Email notification sent to administrator.
