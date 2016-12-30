@@ -3,9 +3,9 @@
 ## Admin ##
 #Create Exercise#
 
-#Create Exam#
+###Create Exam###
 
-#Edit Exam#
+###Edit Exam###
 _As an Administrator I want to edit an exam. So that I can modify it when I want._
 
 **First**, select the “View Exams” button locate in the left part of the screen. 
@@ -16,7 +16,7 @@ Then, you can edit the exam’s Name, Degree, Couse, Code Language, Date, and ea
 
 ![Edit Exam Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/editExam.gif?raw=true)
 
-#Delete Exam#
+###Delete Exam###
 _As an administrator I want to be able to delete exams So that I can exclude them from the system._
 
 **First**, select the “View Exams” button locate in the left part of the screen. 
@@ -28,7 +28,7 @@ _As an administrator I want to be able to delete exams So that I can exclude the
 ![Delete Exam Tutoriakl](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/deleteExam.gif?raw=true)
 
 
-#Global View of an Exam#
+###Global View of an Exam###
 _As an administrator. I want to view a table with my exams, respective created questions and assigned examiners. So that I can delegate exams to the examiners available._
 
 **First**, select the “View Exams” button locate in the left part of the screen. 
@@ -40,9 +40,9 @@ _As an administrator. I want to view a table with my exams, respective created q
 ![Global View Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/globalView.gif?raw=true)
 
 
-#Export Grades# 
+###Export Grades###
 
-#Import Submissions# 
+###Import Submissions### 
 _As an administrator I want to have an import submissions option So that I can be redirected to the import screen._ 
 
 **First**, select the “View Exams” button locate in the left part of the screen. 
@@ -67,7 +67,7 @@ _As an administrator I want to have an import submissions option So that I can b
 
 ![Import Submissions Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/importSubmissions.gif?raw=true)
 
-#Create Examiner# 
+###Create Examiner### 
 _As an administrator. I want to create new examiners attributing them a name, username, email and password. So that I can add new examiners' profiles to the platform._
 
 **First**, select the “Create Examiner” button located in the left part of the screen.
@@ -83,9 +83,9 @@ _As an administrator. I want to create new examiners attributing them a name, us
 ![Create Examiner Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/createExaminer.gif?raw=true)
 
 
-#Edit Examiner# 
+###Edit Examiner### 
 
-#Delegate Exercise to Examiner# 
+###Delegate Exercise to Examiner### 
 
 ##Examiner## 
 
