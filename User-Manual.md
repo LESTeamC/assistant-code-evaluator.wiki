@@ -52,6 +52,14 @@ The created exercise will now be presented at the “Create Exams” view.
 
 ###Create Exam###
 
+_As an Administrator I want to create an exam So that I can have an automatic evaluation._
+
+**First**, to create an Exam, you must fill all the exam info: Exam Name, Degree, Couse, Code Language and the Exam Date.
+
+**Then**, after all the form has been fulfilled you can click the “Create Exam” button, located at the bottom of the page.
+
+![Edit Exam Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/createExam.gif?raw=true)
+
 ###Edit Exam###
 _As an Administrator I want to edit an exam. So that I can modify it when I want._
 
