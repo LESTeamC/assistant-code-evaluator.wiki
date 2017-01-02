@@ -163,7 +163,7 @@ _As an administrator I want to be notified by email, as well as the examiner, wh
 
 _As an administrator I want to select, by username, an examiner available So that I can delegate him to an exercise from an exam._
 
-**First**, , as an administrator select the “Delegate Exercise” tab from the right side menu.
+**First**, as an administrator select the “Delegate Exercise” tab from the right side menu.
 
 **Then**, select an exercise that you want to delegate an examiner.
 
