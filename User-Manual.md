@@ -25,11 +25,11 @@ _As an Administrator I want to create an exercise So that I can use it on an exa
 
 •	The descriptions weight of all Criterias combined must be equals to 100%
 
-Criteria description 1 = Gama 1, weight 60%
+        Criteria description 1 = Gama 1, weight 60%
 
-Criteria description 2 = Gama 1, weight 40%
+        Criteria description 2 = Gama 1, weight 40%
 
-Criteria Total = weight 100%
+        Criteria Total = weight 100%
 
 **Libraries**: 
 Some exercises require a library to be loaded so that the software can compile the code.
