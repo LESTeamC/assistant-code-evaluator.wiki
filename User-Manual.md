@@ -25,6 +25,7 @@ Criteria Total = weight 100%
 
 **Libraries**: 
 Some exercises require a library to be loaded so that the software can compile the code.
+
 To upload a library you must simple select the “Import Libraries” button at the bottom of the Create Exercise form.
 The libraries have some unique Compilation and Execution commands.
 
@@ -33,6 +34,7 @@ Compilation:
 In the command build, where the name of the specific file should be, put something in square brackets. 
 
 Example: "gcc [file name] library.c"
+
 Execution: For the execution command, in the place where the name of the file should be, insert square brackers. 
 
 Example: "[file name] arg1 arg2"
