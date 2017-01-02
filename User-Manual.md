@@ -96,6 +96,14 @@ _As an administrator. I want to view a table with my exams, respective created q
 
 
 ###Export Grades###
+_As an administrator I want to Export grades so that I can save the grades and evaluate the students for the semester._
+
+**First**, to export an exam grade you must select the exam at the “View Exams” tab and press the “Export Grade” button.
+
+**Notice**, This action will result in a CSV with all the exam information. The file is downloaded automatically by your browser.
+
+![Global View Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/exportGrades.gif?raw=true)
+
 
 ###Import Submissions### 
 _As an administrator I want to have an import submissions option So that I can be redirected to the import screen._ 
