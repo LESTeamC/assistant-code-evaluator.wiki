@@ -15,13 +15,20 @@ _As an Administrator I want to create an exercise So that I can use it on an exa
 **Notice**: 
 
 •	The weight all questions combined must be equals to 100%
+
         Ex: Question 1 = weight 50%
+
         Ex: Question 2 = weight 50%
+
         Total: weight 100%.
 
+
 •	The descriptions weight of all Criterias combined must be equals to 100%
+
 Criteria description 1 = Gama 1, weight 60%
+
 Criteria description 2 = Gama 1, weight 40%
+
 Criteria Total = weight 100%
 
 **Libraries**: 
