@@ -147,6 +147,17 @@ _As an administrator. I want to create new examiners attributing them a name, us
 
 
 ###Edit Examiner### 
+_As an administrator I want to be notified by email, as well as the examiner, when the said examiner is edited/created so that I have a record of my action and the examiner gets its platform credentials._
+
+**First**, as an administrator you must select the “View Examiners” tab on the right side. 
+
+**Then**, you must select an examiner that is presented on the list and select the “Edit” or “Delete” button.
+
+**Then**, you must fill the form that is presented. The account will be updated as you selected. If you would like to change the password you must select the “Change Password” otherwise the password will remain the same as before.
+
+**Notice**: An email containing the user information will be sent to the edited user.
+
+ ![Create Examiner Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/editexaminer.gif?raw=true)
 
 ###Delegate Exercise to Examiner### 
 
