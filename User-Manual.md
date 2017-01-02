@@ -13,6 +13,7 @@ _As an Administrator I want to create an exercise So that I can use it on an exa
 ![Edit Exam Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/createExercise.gif?raw=true)
 
 **Notice**: 
+
 •	The weight all questions combined must be equals to 100%
         Ex: Question 1 = weight 50%
         Ex: Question 2 = weight 50%
