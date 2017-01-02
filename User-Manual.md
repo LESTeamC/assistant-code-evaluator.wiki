@@ -31,8 +31,10 @@ The libraries have some unique Compilation and Execution commands.
 **Notice**:
 Compilation: 
 In the command build, where the name of the specific file should be, put something in square brackets. 
+
 Example: "gcc [file name] library.c"
 Execution: For the execution command, in the place where the name of the file should be, insert square brackers. 
+
 Example: "[file name] arg1 arg2"
 
 The created exercise will now be presented at the “Create Exams” view.
