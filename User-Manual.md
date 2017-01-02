@@ -102,7 +102,7 @@ _As an administrator I want to Export grades so that I can save the grades and e
 
 **Notice**, This action will result in a CSV with all the exam information. The file is downloaded automatically by your browser.
 
-![Global View Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/exportGrades.gif?raw=true)
+![Global View Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/exportGrade.gif?raw=true)
 
 
 ###Import Submissions### 
