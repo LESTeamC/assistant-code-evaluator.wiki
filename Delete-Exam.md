@@ -14,4 +14,6 @@ _PV 5.2_<br>
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Enter in the platform and select an "Exam" from the list and press “DELETE EXAM” on the left bottom side of the screen.| A new Pop-up is available to confirm if I am possitive that I want to delete the selected exam.
+Enter in the platform and select an "Exam" from the list.| Options below become available (buttons are disabled).
+Select an exam and press “DELETE EXAM” button on the bottom of the screen.| A new Pop-up is available to confirm if I am possitive that I want to delete the selected exam.
+Verify that after clicking "DELETE EXAM" the exam is removed from the table.| Verification done successfully.
