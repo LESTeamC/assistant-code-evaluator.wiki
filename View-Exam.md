@@ -35,4 +35,4 @@ _PV 3.1_<br>
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Enter in the platform and select “Import Submissions” on the right bottom side of the screen.| By clicking the button I want to be redirect to the Import Submissions page.
+Enter in the platform and select “Import Submissions” on the right bottom side of the screen.| By clicking the button I am redirect to the Import Submissions page.
