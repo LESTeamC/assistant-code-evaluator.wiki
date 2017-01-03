@@ -66,3 +66,4 @@ _PV 12.6_<br>
 Input | Expected Result
 --- | --- |
 Click "delete" button on the bottom of "View Examiners" screen.| A pop-up window appears with two available options: yes or no.
+Verify that by clicking "yes" on popup window an examiner is deleted. | Verification done succesfully: the selected examiner does not appear on the table.
