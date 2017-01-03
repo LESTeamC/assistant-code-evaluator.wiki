@@ -15,7 +15,7 @@ _PV 11.1_<br>
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-On the left side of the screen, there is a window with the student's submitted code| Verification done successfully.
+On the left side of the screen, there are all the exercises available on the platform with their respective information.| Verification done successfully.
 
 _PV 11.4_<br>
 **As an examiner**<br>
@@ -26,7 +26,7 @@ _PV 11.4_<br>
 Input | Expected Result
 --- | --- |**_**_
 On the combobox, select one of the options for status| The list is filtered accordingly.
-On the degree input field, Insert the name of a degree| The list is filtered accordingly.
+On the degree input field, insert the name of a degree| The list is filtered accordingly.
 
 _PV 11.2_<br>
 **As an examiner**<br>
@@ -36,8 +36,8 @@ _PV 11.2_<br>
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Click on one of the exercises| The submissions list is filled with the submissions for the selected exercise.
-Click one another exercise| The submissions list is refreshed with the submissions for the selected exercise.
+Click in one of the exercises| The submissions list, on the right side of the screen, is filled with the submissions for the selected exercise.
+Click one another exercise| The submissions list, on the right side of the screen, is refreshed with the submissions for the selected exercise.
 
 _PV 11.3_<br>
 **As an examiner**<br>
