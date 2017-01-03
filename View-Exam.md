@@ -14,7 +14,7 @@ _PV 3.2_<br>
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Enter in the platform and is presented a list of exams with the info about them.| Several options are available for exam treatment.
+Verify when entering in the platform a list of exams and its info is presented.| Verification done succesfully: exam information and other options are available.
 Enter in the platform and select “VIEW EXAM” on the left bottom side of the screen.| By clicking the button I want to be redirect to the View Exam page, where he can update it.
 
 _PV 3.3_<br>
