@@ -14,6 +14,5 @@ _PV 1.1_<br>
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Login as Admin clicking on "Admin Zone" on bottom right of the screen.| A different login page appears.
 Login as Examiner clicking on "Examiner Zone" on bottom right of the screen.| A different login page appears.
-Introduce username and password in text boxes.| Logged into the platform, viewing respective homepage according to login.
+Introduce username and password in text boxes.| Logged into the platform, viewing respective homepage.
