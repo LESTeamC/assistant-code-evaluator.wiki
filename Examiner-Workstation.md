@@ -16,7 +16,7 @@ _PV 13.1_<br>
 Input | Expected Result
 --- | --- |
 Select one submission from the Home Screen and press Select| The Workstation screen is presented.
-Verify  that there is a text area with the submission code| Verification done successfully.
+Verify that there is a text area with the submission code| Verification done successfully.
 
 _PV 13.2_<br>
 **As an examiner**<br>
@@ -38,7 +38,7 @@ _PV 13.5_<br>
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Verify that all the relevant exercise information is on the bottom of the screen _**and the exam information in in the header section**_| Verification done successfully.
+Verify that all the relevant exercise information is on the bottom of the screen and the exam information in in the header section.| Verification done successfully.
 
 _PV 13.4_<br>
 **As an examiner**<br>
@@ -48,7 +48,7 @@ _PV 13.4_<br>
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Click on the Home icon| The Dashboard screen is presented.
+Click on the Home icon.| The Dashboard screen is presented.
 
 _PV 13.6_<br>
 **As an examiner**<br>
@@ -83,4 +83,4 @@ _PV 13.3_<br>
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Insert a comment in the text area for comment and press the Insert Comment button| A popup is presented with the previously inserted text.
+Insert a comment in the text area for comment.| The comment remains associated to the submission until it is deleted.
