@@ -15,7 +15,7 @@ _PV 12.4_<br>
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Select option "Examiners - View" in left sidebar.| A table with available examiners sorted by name and username appears.
+Select option "Examiners - View" in left sidebar.| A table with available examiners sorted by name and username appears on the right side of screen.
 
 ## Mockups "Edit Examiner"
 
@@ -24,12 +24,14 @@ Select option "Examiners - View" in left sidebar.| A table with available examin
 _PV 12.1_<br>
 **As an administrator**<br>
 **I want** to edit the profile of an examiner in the platform<br>
-**So that** I can update his data (username or login).<br>
+**So that** I can update his data.<br>
 
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
+Select option "Examiners - View" in left sidebar.| A table with available examiners sorted by name and username appears.
 Select a examiner from the table and press "Edit" button on the bottom of the screen.| Redirected to new window where can update data of the selected examiner.
+Verify that the fields available for update are: name, username, email and as optional password. |Verification done succesfully.
 
 ![edit_examiner_password](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/examiner_edit-examiner-password.png?raw=true)
 
@@ -44,7 +46,9 @@ _PV 12.2_<br>
 #### _Acceptance test_
 Input | Expected Result
 --- | --- |
-Click on "EDIT" button.| A dialog window appears with two buttons: to confirm or cancel my action.
+Choose option to change password in "Edit Examiner".| Form fields become available.
+Fill the fields of password from the selected examiner.| Password updated.
+Fill the field "confirm password" with a different value from "password" field.| A popup window appears warning for this situation.
 
 ## Mockup "Delete Examiner"
 
