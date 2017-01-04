@@ -26,10 +26,14 @@ password: admin<br>
 username: operations<br>
 password: operations<br>
 
-Additional Pages: 
+# Additional Pages
 
 *  User Stories:
 https://github.com/LESTeamC/assistant-code-evaluator/wiki/User-Stories
+
+* User Manual:
+https://github.com/LESTeamC/assistant-code-evaluator/wiki/User-Manual
+
 
 [Product Vision](https://github.com/LESTeamC/assistant-code-evaluator/wiki/User-Stories)
 ------
