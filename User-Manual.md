@@ -1,6 +1,16 @@
 # Use Cases by user role #
 
 ## Admin ##
+###Create Exam###
+
+_As an Administrator I want to create an exam So that I can have an automatic evaluation._
+
+**First**, to create an Exam, you must fill all the exam info: Exam Name, Degree, Couse, Code Language and the Exam Date.
+
+**Then**, after all the form has been fulfilled you can click the “Create Exam” button, located at the bottom of the page.
+
+![Edit Exam Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/createExam.gif?raw=true)
+
 ###Create Exercise###
 _As an Administrator I want to create an exercise So that I can use it on an exam._
 
@@ -50,15 +60,6 @@ Execution: For the execution command, in the place where the name of the file sh
 
 The created exercise will now be presented at the “Create Exams” view.
 
-###Create Exam###
-
-_As an Administrator I want to create an exam So that I can have an automatic evaluation._
-
-**First**, to create an Exam, you must fill all the exam info: Exam Name, Degree, Couse, Code Language and the Exam Date.
-
-**Then**, after all the form has been fulfilled you can click the “Create Exam” button, located at the bottom of the page.
-
-![Edit Exam Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/createExam.gif?raw=true)
 
 ###Edit Exam###
 _As an Administrator I want to edit an exam. So that I can modify it when I want._
@@ -105,7 +106,7 @@ _As an administrator I want to Export grades so that I can save the grades and e
 ![Global View Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/exportGrade.gif?raw=true)
 
 
-###Import Submissions### 
+###Import Submissions###
 _As an administrator I want to have an import submissions option So that I can be redirected to the import screen._ 
 
 **First**, select the “View Exams” button locate in the left part of the screen. 
@@ -130,7 +131,7 @@ _As an administrator I want to have an import submissions option So that I can b
 
 ![Import Submissions Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/importSubmissions.gif?raw=true)
 
-###Create Examiner### 
+###Create Examiner###
 _As an administrator. I want to create new examiners attributing them a name, username, email and password. So that I can add new examiners' profiles to the platform._
 
 **First**, select the “Create Examiner” button located in the left part of the screen.
@@ -146,7 +147,7 @@ _As an administrator. I want to create new examiners attributing them a name, us
 ![Create Examiner Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/createExaminer.gif?raw=true)
 
 
-###Edit Examiner### 
+###Edit Examiner###
 _As an administrator I want to be notified by email, as well as the examiner, when the said examiner is edited/created so that I have a record of my action and the examiner gets its platform credentials._
 
 **First**, as an administrator you must select the “View Examiners” tab on the right side. 
@@ -159,7 +160,7 @@ _As an administrator I want to be notified by email, as well as the examiner, wh
 
  ![Create Examiner Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/editexaminer.gif?raw=true)
 
-###Delegate Exercise to Examiner### 
+###Delegate Exercise to Examiner###
 
 _As an administrator I want to select, by username, an examiner available So that I can delegate him to an exercise from an exam._
 
@@ -171,8 +172,7 @@ _As an administrator I want to select, by username, an examiner available So tha
 
  ![Create Examiner Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/delegateExercise.gif?raw=true)
 
-##Examiner## 
-
+##Examiner##
 ###Evaluate Exercise###
 _As an examiner I want to be able to see the question and fill the grading criteria of the selected exercise So that I can be able to grade the submission._
 
