@@ -1,5 +1,7 @@
 #Welcome to the assistant-code-evaluator wiki!
 
+![ACE Slogan](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/mockups/Assistant%20code%20evaluator%20(2).jpg)
+
 Our email:
 
 assistantcodevaluator@gmail.com
