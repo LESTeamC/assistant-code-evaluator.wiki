@@ -198,3 +198,8 @@ After assigning the grade click on the “Save Evaluation” button.
 •	After filling the criteria, the final grade is presented in percentage and value (out of 20). 
 
 ![Evaluate Exercise Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/evaluateExercise.gif?raw=true)
+
+
+**For a PDF version please select the link below**
+
+[Manual PDF](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/AssistantCodeEvaluatorManual.pdf)
