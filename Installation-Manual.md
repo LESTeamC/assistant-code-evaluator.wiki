@@ -149,4 +149,5 @@ The project will need another directory to manage the users' input:
 Reminder: This folder should have the same owner as the project's workspace owner. You can check that and change permissions with:
 
 `ls -ld directory`
+
 `sudo chown username: myfolder`
