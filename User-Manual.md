@@ -186,6 +186,9 @@ _As an administrator I want to select, by username, an examiner available So tha
  ![Create Examiner Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/delegateExercise.gif?raw=true)
 
 ##Examiner##
+###Login###
+![Examiner Login](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/login-examiner.gif?raw=true)
+
 ###Evaluate Exercise###
 _As an examiner I want to be able to see the question and fill the grading criteria of the selected exercise So that I can be able to grade the submission._
 
