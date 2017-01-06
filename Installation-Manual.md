@@ -47,38 +47,56 @@ To install NGINX, run the following command:
 
 Then configure the following file `/etc/nginx/sites-available/default`:
 
-`        listen 90 default_server;`
-        `listen [::]:90 ipv6only=on default_server;`
+`listen 90 default_server;`
 
-        `root <path-to-ace-project>/implementation/angular-code-evaluator/;`
+`listen [::]:90 ipv6only=on default_server;`
 
-        `# Add index.php to the list if you are using PHP`
-        `index index.html index.htm index.php index.nginx-debian.html;`
+`root <path-to-ace-project>/implementation/angular-code-evaluator/;`
 
-        `server_name _;`
+`# Add index.php to the list if you are using PHP`
 
-        `location / {`
-                `# First attempt to serve request as file, then`
-                `# as directory, then fall back to displaying a 404.`
-                `try_files $uri $uri/ =404;`
-        `}`
+`index index.html index.htm index.php index.nginx-debian.html;`
 
-        `# Here we proxy pass only the base path`
-        `location = /myangular2app/ {`
-            `proxy_set_header   X-Real-IP $remote_addr;`
-            `proxy_set_header   Host      $http_host;`
-            `proxy_pass         http://<IP>:80;`
-        `}`
+`server_name _;`
 
-        `# Here we proxy pass all the browsersync stuff including`
-        `# all the websocket traffic`
-        `location /browser-sync {`
-            `proxy_set_header   X-Real-IP $remote_addr;`
-            `proxy_pass         http://192.168.58.62:80;`
-            `proxy_http_version 1.1;`
-            `proxy_set_header   Upgrade $http_upgrade;`
-            `proxy_set_header   Connection "upgrade";`
-            `proxy_set_header   Host $host;`
+`location / {`
+`# First attempt to serve request as file, then`
+
+`# as directory, then fall back to displaying a 404.`
+
+`try_files $uri $uri/ =404;`
+
+`}`
+
+`# Here we proxy pass only the base path`
+
+`location = /myangular2app/ {`
+
+`proxy_set_header   X-Real-IP $remote_addr;`
+
+`proxy_set_header   Host      $http_host;`
+
+`proxy_pass         http://<IP>:80;`
+
+`}`
+
+`# Here we proxy pass all the browsersync stuff including`
+
+`# all the websocket traffic`
+
+`location /browser-sync {`
+
+`proxy_set_header   X-Real-IP $remote_addr;`
+
+`proxy_pass         http://192.168.58.62:80;`
+
+`proxy_http_version 1.1;`
+
+`proxy_set_header   Upgrade $http_upgrade;`
+
+`proxy_set_header   Connection "upgrade";`
+
+`proxy_set_header   Host $host;`
 
 Adjust <path-to-ace-project> to point your project's path and <IP> to your machine's IP.
 
