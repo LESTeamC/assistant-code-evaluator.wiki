@@ -47,9 +47,7 @@ To install NGINX, run the following command:
 
 Then configure the following file `/etc/nginx/sites-available/default`:
 
-` 
-server {
-        listen 90 default_server;
+`       listen 90 default_server;
         listen [::]:90 ipv6only=on default_server;
 
         root <path-to-ace-project>/implementation/angular-code-evaluator/;
@@ -81,9 +79,6 @@ server {
             proxy_set_header   Upgrade $http_upgrade;
             proxy_set_header   Connection "upgrade";
             proxy_set_header   Host $host;
-        }
-}
-
 `
 
 Adjust <path-to-ace-project> to point your project's path and <IP> to your machine's IP.
