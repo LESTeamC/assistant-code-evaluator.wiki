@@ -18,3 +18,19 @@ Or:
 2. Create a desktop file at `/usr/share/applications/`
 3. Create the respective executable at `/usr/bin/`.
 4. Run STS.
+
+## Sublime Text
+
+As for the front-end code, Sublime Text is a well known code editor and it can suit your needs. To install it, you can run:
+
+`sudo add-apt-repository ppa:webupd8team/sublime-text-3`
+
+`sudo apt-get update`
+
+`sudo apt-get install sublime-text-installer`
+
+## Visual Studio Code
+
+Visual Studio Code has become a reliable alternative, and if you choose for this option:
+
+`https://code.visualstudio.com/`
