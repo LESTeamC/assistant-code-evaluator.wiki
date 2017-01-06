@@ -3,7 +3,7 @@
 ## Login ##
 ###Choose login###
 
-_ As an administrator I want to have an option in login page only for ADMIN so that I can introduce the administrator credentials_
+_As an administrator I want to have an option in login page only for ADMIN so that I can introduce the administrator credentials_
 
 **First**, to login in the system you must select your user type (Admin or Examiner) by clicking the option on the right side of the application.
 
