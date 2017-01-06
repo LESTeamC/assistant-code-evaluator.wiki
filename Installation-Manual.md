@@ -30,11 +30,13 @@ Replace <path-to-maven> with the directory in where you have installed or downlo
 Node.js and npm are essential to Angular development. Check if you have them installed in your system with:
 
 `node --version`
+
 `npm --version`
 
 If you haven't installed them in your system, you'll need to:
 
 `sudo apt-get install nodejs`
+
 `sudo apt-get install npm`
 
 ## NGINX Setup
@@ -45,7 +47,8 @@ To install NGINX, run the following command:
 
 Then configure the following file `/etc/nginx/sites-available/default`:
 
-` server {
+` 
+server {
         listen 90 default_server;
         listen [::]:90 ipv6only=on default_server;
 
@@ -79,7 +82,9 @@ Then configure the following file `/etc/nginx/sites-available/default`:
             proxy_set_header   Connection "upgrade";
             proxy_set_header   Host $host;
         }
-}`
+}
+
+`
 
 Adjust <path-to-ace-project> to point your project's path and <IP> to your machine's IP.
 
@@ -120,6 +125,7 @@ Grant access to the user:
 ACE is built upon the Spring framework. To start the deployment, access `implementation/spring-code-evaluator` at the project's root and run:
 
 `mvn clean package`
+
 `./deploy`
 
 The `deploy` file will manage your server instances by checking if any exist and starting one in the background.
