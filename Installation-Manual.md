@@ -136,3 +136,17 @@ Angular will manage your front-end, and likewise the back-end, access `implement
 `./deploy`
 
 By doing so, you'll install the npm dependencies and launch the front-end server.
+
+### File Directory
+
+The project will need another directory to manage the users' input:
+
+`cd /home/`
+`mkdir itporto` 
+`cd itporto`
+`mkdir ace`
+
+Reminder: This folder should have the same owner as the project's workspace owner. You can check that and change permissions with:
+
+`ls -ld directory`
+`sudo chown username: myfolder`
