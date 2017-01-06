@@ -6,14 +6,6 @@ Our email:
 
 assistantcodevaluator@gmail.com
 
-
-# Jenkins Access
-
-http://les16c.fe.up.pt:8080/
-
-username: lesteamc<br>
-password: lesteamc2016
-
 # Staging Server (For Acceptance Testing)
 
 http://les16c.fe.up.pt/login
