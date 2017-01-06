@@ -47,10 +47,7 @@ To install NGINX, run the following command:
 
 Then configure the following file `/etc/nginx/sites-available/default`:
 
-`       listen 90 default_server;
-        listen [::]:90 ipv6only=on default_server;
-
-        root <path-to-ace-project>/implementation/angular-code-evaluator/;
+`       root <path-to-ace-project>/implementation/angular-code-evaluator/;
 
         # Add index.php to the list if you are using PHP
         index index.html index.htm index.php index.nginx-debian.html;
