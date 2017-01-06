@@ -1,5 +1,18 @@
 # Use Cases by user role #
 
+## Login ##
+###Choose login###
+
+_ As an administrator I want to have an option in login page only for ADMIN so that I can introduce the administrator credentials_
+
+**First**, to login in the system you must select your user type (Admin or Examiner) by clicking the option on the right side of the application.
+
+**Then**, insert your credentials.
+
+**Notice**, if you don't have a credential, you must ask the system admin for one.
+
+![Edit Exam Tutorial](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/loginGif.gif?raw=true)
+
 ## Admin ##
 ###Create Exam###
 
