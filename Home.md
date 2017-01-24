@@ -16,8 +16,3 @@ The following table demonstrates our product vision for assistant code:
 ![Product Vision Board](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/Product%20Vision/TheProductVisionBoard_TeamC.png?raw=true?raw=true)
 
 Also available in .pdf format at : [TheProductVisionBoard_TeamC](https://github.com/LESTeamC/assistant-code-evaluator/blob/master/deliverables/Product%20Vision/TheProductVisionBoard_TeamC.pdf)
-
-# Mockups
-
-For the different mockups designed for user stories, please navigate through the pages available in the right bar.<br>
-Each page has the name of the main features developed for Assistant Code Evaluator: please select one to more information (e.g. acceptance tests).
