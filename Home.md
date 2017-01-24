@@ -6,14 +6,7 @@ Our email:
 
 assistantcodevaluator@gmail.com
 
-# Additional Pages
-
-*  User Stories:
-https://github.com/LESTeamC/assistant-code-evaluator/wiki/User-Stories
-
-* User Manual:
-https://github.com/LESTeamC/assistant-code-evaluator/wiki/User-Manual
-
+Please navigate through right sidebar to get into our work.
 
 [Product Vision](https://github.com/LESTeamC/assistant-code-evaluator/wiki/User-Stories)
 ------
