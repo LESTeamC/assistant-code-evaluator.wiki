@@ -1,3 +1,8 @@
+### Welcome to our Development page!
+Here you can find in more detail some development issues across the project.<br>
+Please navigate through this 3rd point of the right sidebar to get in touch.<br>
+Below we explain the development flow followed for Assistant Code Evaluator.
+
 # Development flow
 
 <img src="http://nvie.com/img/git-model@2x.png" alt="Drawing" width="500px"/>
