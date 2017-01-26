@@ -8,3 +8,5 @@
 3.Development
 + [Development Environment](https://github.com/LESTeamC/assistant-code-evaluator/wiki/Development-Environment)
 + [Staging Server](https://github.com/LESTeamC/assistant-code-evaluator/wiki/Staging-Server)
++ [Model Diagrams] (https://github.com/LESTeamC/assistant-code-evaluator/wiki/Model-Diagrams)
++ [Database Model] (https://github.com/LESTeamC/assistant-code-evaluator/wiki/DataBase-Model)
