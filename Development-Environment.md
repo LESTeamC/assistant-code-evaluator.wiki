@@ -6,7 +6,7 @@
 
 Since this application is built with Spring, we recommend using Spring Tool Suite, which is available for Windows, Linux and OS X. You can download it here:
 
-`https://spring.io/tools/sts/all`
+https://spring.io/tools/sts/all
 
 ### Windows
 
@@ -34,7 +34,7 @@ Or:
 
 ## Sublime Text
 
-As for the front-end code, Sublime Text is a well known code editor and it can suit your needs. To install it, you can go to ´https://www.sublimetext.com/3´:
+As for the front-end code, Sublime Text is a well known code editor and it can suit your needs. To install it, you can go to https://www.sublimetext.com/3:
 
 ### Windows
 
