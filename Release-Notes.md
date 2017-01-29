@@ -66,7 +66,7 @@ This bug will be fixed in the upcoming delivery.
 The CSV File for Student import is required to have the desired format.
 There is an example [here](https://github.com/LESTeamC/assistant-code-evaluator/blob/staging/implementation/angular-code-evaluator/students.csv) that can be uses for testing!
 
-##Beta Release (11/11/2016)
+##Release 0.1 (11/11/2016)
 
 http://les16c.fe.up.pt:3000/login
 
