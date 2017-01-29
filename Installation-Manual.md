@@ -69,14 +69,14 @@ server {
         location = /myangular2app/ {
             proxy_set_header   X-Real-IP $remote_addr;
             proxy_set_header   Host      $http_host;
-            proxy_pass         http://<IP>:80;
+            proxy_pass         http://<your-intended-IP>:<[optional]your-intended-port>;
         }
 
         # Here we proxy pass all the browsersync stuff including
         # all the websocket traffic
         location /browser-sync {
             proxy_set_header   X-Real-IP $remote_addr;
-            proxy_pass         http://192.168.58.62:80;
+            proxy_pass         http://<your-intended-IP>:<[optional]your-intended-port>;
             proxy_http_version 1.1;
             proxy_set_header   Upgrade $http_upgrade;
             proxy_set_header   Connection "upgrade";
