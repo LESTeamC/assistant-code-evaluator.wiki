@@ -12,10 +12,10 @@ Since this application is built with Spring, we recommend using Spring Tool Suit
 
 Unzip the download of STS to the root directory of a drive (this will avoid possible problems with long pathnames).
 
-´´´
+```
 prompt> cd C:\
 prompt> "%JAVA_HOME%"\bin\jar xf \full…path…to\springsource-tool-suite-2.3.0.RELEASE-e3.4-win32.zip
-´´´
+```
 
 To verify the installation, run the eclipse.exe executable in the unzipped directory and check that STS displays a welcome panel. The first time there may be a short delay due to the initial set-up of indexes.
 
