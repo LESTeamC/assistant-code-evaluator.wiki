@@ -4,11 +4,22 @@
 
 ## Spring Tool Suite
 
-Since this application is built with Spring, we recommend using Spring Tool Suite, which you can download here:
+Since this application is built with Spring, we recommend using Spring Tool Suite, which is available for Windows, Linux and OS X. You can download it here:
 
 `https://spring.io/tools/sts/all`
 
-You can:
+### Windows
+
+Unzip the download of STS to the root directory of a drive (this will avoid possible problems with long pathnames).
+
+´´´
+prompt> cd C:\
+prompt> "%JAVA_HOME%"\bin\jar xf \full…path…to\springsource-tool-suite-2.3.0.RELEASE-e3.4-win32.zip
+´´´
+
+To verify the installation, run the eclipse.exe executable in the unzipped directory and check that STS displays a welcome panel. The first time there may be a short delay due to the initial set-up of indexes.
+
+### Unix
 
 1. Extract the file.
 2. Go to `sts-bundle/sts-<x>.RELEASE/`.
@@ -23,7 +34,19 @@ Or:
 
 ## Sublime Text
 
-As for the front-end code, Sublime Text is a well known code editor and it can suit your needs. To install it, you can run:
+As for the front-end code, Sublime Text is a well known code editor and it can suit your needs. To install it, you can go to ´https://www.sublimetext.com/3´:
+
+### Windows
+
+Download the .exe.
+
+### OS X
+
+Download the .dmg.
+
+Or:
+
+### Ubuntu
 
 `sudo add-apt-repository ppa:webupd8team/sublime-text-3`
 
@@ -40,6 +63,7 @@ Visual Studio Code has become a reliable alternative, and it's available for Win
 ## Postman
 
 Postman is available as a chrome's extension, making it even more simple to install. But if you do not have chrome or want to follow this way, Postman is also available as a native app for Windows, Linux and OS X:
+
 `https://www.getpostman.com/apps`
 
 
