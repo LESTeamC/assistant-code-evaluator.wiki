@@ -33,15 +33,13 @@ As for the front-end code, Sublime Text is a well known code editor and it can s
 
 ## Visual Studio Code
 
-Visual Studio Code has become a reliable alternative, and if you choose for this option:
+Visual Studio Code has become a reliable alternative, and it's available for Windows, Linux and OS X . If you choose for this option:
 
 `https://code.visualstudio.com/`
 
-
-## Chrome
-
-
-
 ## Postman
+
+Postman is available as a chrome's extension, making it even more simple to install. But if you do not have chrome or want to follow this way, Postman is also available as a native app for Windows, Linux and OS X:
+`https://www.getpostman.com/apps`
 
 
