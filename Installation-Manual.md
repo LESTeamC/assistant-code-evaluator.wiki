@@ -85,7 +85,11 @@ server {
 }
 ```
 
-Adjust <path-to-ace-project> to point your project's path and <IP> to your machine's IP.
+Adjust <path-to-ace-project> to point your project's path and <your-intended-IP> to your machine's IP.
+
+To force your npm server's port you can edit it inside `bs-config.json` file as mentioned in the docs:
+
+https://github.com/johnpapa/lite-server#custom-configuration
 
 ## MySQL Setup
 
