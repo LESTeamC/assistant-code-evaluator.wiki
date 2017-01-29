@@ -58,12 +58,12 @@ Or:
 
 Visual Studio Code has become a reliable alternative, and it's available for Windows, Linux and OS X . If you choose for this option:
 
-`https://code.visualstudio.com/`
+https://code.visualstudio.com/
 
 ## Postman
 
 Postman is available as a chrome's extension, making it even more simple to install. But if you do not have chrome or want to follow this way, Postman is also available as a native app for Windows, Linux and OS X:
 
-`https://www.getpostman.com/apps`
+https://www.getpostman.com/apps
 
 
