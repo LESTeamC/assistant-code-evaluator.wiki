@@ -1,5 +1,7 @@
 # Development Environment
 
+# Tools
+
 ## Spring Tool Suite
 
 Since this application is built with Spring, we recommend using Spring Tool Suite, which you can download here:
@@ -34,3 +36,12 @@ As for the front-end code, Sublime Text is a well known code editor and it can s
 Visual Studio Code has become a reliable alternative, and if you choose for this option:
 
 `https://code.visualstudio.com/`
+
+
+## Chrome
+
+
+
+## Postman
+
+
